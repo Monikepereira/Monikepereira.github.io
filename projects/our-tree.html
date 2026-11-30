@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Tree · Case study · Monike Pereira</title>
+<meta name="description" content="Our Tree: a private family tree app that families build together. Designed by Monike Pereira, built with AI.">
+<script>try{var l=localStorage.getItem('lang')||((navigator.language||'').toLowerCase().indexOf('pt')===0?'pt':'en');if(l==='pt')document.documentElement.classList.add('pt')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#content"><span class="en">Skip to content</span><span class="pt">Pular para o conteúdo</span></a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <span class="brand-logo" aria-hidden="true">logo</span>
+      <span class="brand-name">Monike Pereira</span>
+    </a>
+    <div class="header-right">
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <a href="../index.html#work"><span class="en">Work</span><span class="pt">Trabalhos</span></a>
+        <a href="../about.html"><span class="en">About</span><span class="pt">Sobre</span></a>
+        <a href="#contact"><span class="en">Contact</span><span class="pt">Contato</span></a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang-btn="pt" aria-pressed="false">PT</button>
+      </div>
+      <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="content" lang="en">
+  <section class="wrap case-cover" aria-label="Case cover">
+    <a class="back" href="../index.html#work">← All work</a>
+    <div class="case-intro">
+      <span class="chip">Apps &amp; AI · 2026</span>
+      <h1>Our Tree</h1>
+      <p>A private family tree app that families build together. Designed by me, built with&nbsp;AI.</p>
+      <a class="btn" href="https://nossaarvore.vercel.app" target="_blank" rel="noopener">Open the live app&nbsp;↗</a>
+    </div>
+    <div class="cover-img">
+      <picture>
+        <source media="(max-width: 760px)" srcset="../assets/img/our-tree/cover-mobile.webp">
+        <img src="../assets/img/our-tree/cover-desktop.webp" width="2272" height="840" alt="Our Tree on the computer and on the phone, showing the family tree of the fictional Silva family">
+      </picture>
+    </div>
+    <dl class="facts">
+      <div><dt>Role</dt><dd>UX and product design, decisions and testing. Claude wrote the&nbsp;code.</dd></div>
+      <div><dt>Time</dt><dd>About 60 hours over 17&nbsp;days</dd></div>
+      <div><dt>Tools</dt><dd>Claude Code, Figma, GitHub</dd></div>
+      <div><dt>Platform</dt><dd>Web app for phone and computer, in English and&nbsp;Portuguese</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap section" aria-labelledby="problem-title">
+    <div class="section-head">
+      <p id="problem-title" class="eyebrow">The problem</p>
+      <h2>It started with my great‑grandfather, who came from&nbsp;Italy.</h2>
+      <p class="body-lg">The family story was scattered, and nobody had it all in one&nbsp;place.</p>
+    </div>
+    <div class="trio">
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><h3>Scattered memories</h3><p class="body">Names, dates and stories live with different&nbsp;relatives.</p></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span><div><h3>Too complex</h3><p class="body">Big genealogy sites are made for researchers, not for a grandmother on her&nbsp;phone.</p></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></span><div><h3>Not private</h3><p class="body">Open trees can show living relatives to&nbsp;strangers.</p></div></div>
+    </div>
+    <div class="section-head">
+      <h3 style="font-size: 28px; font-weight: 700">What I looked at</h3>
+      <p class="body">I tested FamilySearch, the biggest free family tree site. Search was confusing, many people were duplicated, and the design was not&nbsp;inviting.</p>
+    </div>
+    <div class="goal">
+      <p class="label">Goal</p>
+      <p class="text">A simple, private tree that the whole family builds&nbsp;together.</p>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="process-title">
+    <div class="section-head">
+      <p id="process-title" class="eyebrow">The process</p>
+      <h2>I prototyped directly in code with AI, in short&nbsp;loops.</h2>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 20px">
+      <ol class="loop" aria-label="The loop, repeated for every feature">
+          <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg></span><span class="num">1</span><span class="name">Idea</span></li>
+          <li aria-hidden="true" class="arrow">→</li>
+          <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span><span class="num">2</span><span class="name">Mockup</span></li>
+          <li aria-hidden="true" class="arrow">→</li>
+          <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span><span class="num">3</span><span class="name">My&nbsp;approval</span></li>
+          <li aria-hidden="true" class="arrow">→</li>
+          <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span><span class="num">4</span><span class="name">Real&nbsp;app</span></li>
+          <li aria-hidden="true" class="arrow">→</li>
+          <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><span class="num">5</span><span class="name">Phone&nbsp;test</span></li>
+          <li aria-hidden="true" class="arrow">→</li>
+          <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></span><span class="num">6</span><span class="name">Adjust</span></li>
+      </ol>
+      <p class="loop-note">↻ Repeated for every feature. Testing the real app on real phones caught problems a Figma prototype would not&nbsp;show.</p>
+    </div>
+    <div class="roles">
+      <div><h3>Me</h3><ul><li>Defined the problem and the&nbsp;rules</li><li>Designed and approved every&nbsp;screen</li><li>Tested on real&nbsp;phones</li></ul></div>
+      <div><h3>Claude (AI)</h3><ul><li>Wrote the&nbsp;code</li><li>Showed a preview before every&nbsp;change</li><li>Ran automated&nbsp;tests</li></ul></div>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="decisions-title">
+    <div class="section-head">
+      <p id="decisions-title" class="eyebrow">Design decisions</p>
+      <h2>Three decisions that made the app&nbsp;simpler.</h2>
+    </div>
+    <article class="decision">
+      <div class="copy-col">
+        <span class="num">01</span>
+        <h3>Four screens became one&nbsp;button</h3>
+        <p class="body">Moving a tree to the cloud happens only once. A whole flow was too much, so it became one button in the&nbsp;menu.</p>
+      </div>
+      <div class="pair">
+        <figure><img src="../assets/img/our-tree/d1-before.webp" width="1400" height="1050" loading="lazy" alt="Before: four screens to move a tree to the cloud"><figcaption>Before</figcaption></figure>
+        <figure><img src="../assets/img/our-tree/d1-after.webp" width="1400" height="1050" loading="lazy" alt="After: one menu item and one short window to move the tree to the cloud"><figcaption>After</figcaption></figure>
+      </div>
+    </article>
+    <article class="decision">
+      <div class="copy-col">
+        <span class="num">02</span>
+        <h3>Top bar and menu, redrawn from my&nbsp;sketch</h3>
+        <p class="body">Search jumped between places and the menu was one long list. I sketched a new layout on my phone, and the menu became short&nbsp;groups.</p>
+      </div>
+      <div class="pair">
+        <figure><img src="../assets/img/our-tree/d2-before.webp" width="1400" height="1050" loading="lazy" alt="Before: old top bar and a long menu list"><figcaption>Before</figcaption></figure>
+        <figure><img src="../assets/img/our-tree/d2-after.webp" width="1400" height="1050" loading="lazy" alt="After: new top bar and a menu in short groups"><figcaption>After</figcaption></figure>
+      </div>
+    </article>
+    <article class="decision">
+      <div class="copy-col">
+        <span class="num">03</span>
+        <h3>Quieter&nbsp;messages</h3>
+        <p class="body">Black pop‑up boxes interrupted all the time. Now the app only speaks up when something is not visible on the screen, in a light&nbsp;style.</p>
+      </div>
+      <div class="pair">
+        <figure><img src="../assets/img/our-tree/d3-before.webp" width="1400" height="1050" loading="lazy" alt="Before: a black pop-up says Colours on"><figcaption>Before</figcaption></figure>
+        <figure><img src="../assets/img/our-tree/d3-after.webp" width="1400" height="1050" loading="lazy" alt="After: the colours simply appear, with no pop-up"><figcaption>After</figcaption></figure>
+      </div>
+    </article>
+  </section>
+
+  <section class="wrap section" aria-labelledby="screens-title">
+    <div class="section-head">
+      <p id="screens-title" class="eyebrow">Main screens</p>
+      <h2>Built for families, not&nbsp;researchers.</h2>
+    </div>
+    <figure class="big-shot">
+      <img src="../assets/img/our-tree/tree-desktop.webp" width="2272" height="1420" loading="lazy" alt="The family tree of the fictional Silva family on the computer, with one colour for each branch">
+      <figcaption class="shot-caption"><strong>The tree</strong><span>The whole family at a&nbsp;glance.</span></figcaption>
+    </figure>
+    <div class="shots">
+      <figure><img src="../assets/img/our-tree/family-view-mobile.webp" width="640" height="1302" loading="lazy" alt="Family view on the phone: Emma with her parents and brother"><figcaption><strong>Family view</strong><span>One person in focus, with parents, partner and&nbsp;children.</span></figcaption></figure>
+      <figure><img src="../assets/img/our-tree/invite-profile-mobile.webp" width="640" height="1302" loading="lazy" alt="Profile of Liam, not in the app yet, with the choice to invite him to view or to join"><figcaption><strong>Private by invite</strong><span>Only people the family invites can see the&nbsp;tree.</span></figcaption></figure>
+      <figure><img src="../assets/img/our-tree/protected-profile-mobile.webp" width="640" height="1302" loading="lazy" alt="Profile of Thomas, marked as protected"><figcaption><strong>Everyone can help, safely</strong><span>Anyone can edit, every change is saved, and checked people are&nbsp;protected.</span></figcaption></figure>
+      <figure><img src="../assets/img/our-tree/birthday-tree-mobile.webp" width="640" height="1302" loading="lazy" alt="The tree on the phone with a birthday cake on Sofia"><figcaption><strong>Birthdays</strong><span>A reason to come back: birthdays of the whole&nbsp;family.</span></figcaption></figure>
+    </div>
+    <a class="btn" style="align-self: flex-start" href="https://nossaarvore.vercel.app" target="_blank" rel="noopener">Open the live app&nbsp;↗</a>
+  </section>
+
+  <section class="wrap section" aria-labelledby="results-title">
+    <div class="section-head">
+      <p id="results-title" class="eyebrow">Results and next steps</p>
+      <h2>Live, and already used by my&nbsp;family.</h2>
+    </div>
+    <div class="results-row">
+      <dl class="stats">
+        <div><dt>family members using&nbsp;it</dt><dd>4</dd></div>
+        <div><dt>more invited, about to&nbsp;join</dt><dd>2</dd></div>
+      </dl>
+      <div class="note-box"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span><div><h3>Why it’s free</h3><p>I built Our Tree as a UX experiment and for my own family. If more families start using it, it stays free, and I’ll pay for a bigger server to hold more trees and&nbsp;photos.</p></div></div>
+    </div>
+    <div class="soon">
+      <span class="chip">Coming soon</span>
+      <p><strong>User testing:</strong> usability tests with 3 to 5 relatives, and what I change after&nbsp;them.</p>
+    </div>
+    <h3 class="steps-title">Next steps</h3>
+    <div class="steps">
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg></span><div><strong>Import and export</strong><span>Bring a tree from other sites with the standard family tree file&nbsp;(GEDCOM).</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><div><strong>Search across&nbsp;families</strong><span>Find relatives in other trees, only for people who have passed&nbsp;away.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><strong>Learn from real users</strong><span>Run the tests, then adjust what people get stuck&nbsp;on.</span></div></div>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="learned-title">
+    <div class="section-head">
+      <p id="learned-title" class="eyebrow">What I learned</p>
+      <h2>Three things I will take to the next&nbsp;project.</h2>
+    </div>
+    <div class="trio">
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><div><h3>Test on real phones&nbsp;early</h3><p class="body">The real app on my phone showed problems no prototype would have&nbsp;shown.</p></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12h8"/></svg></span><div><h3>Simpler is often&nbsp;better</h3><p class="body">A flow used only once does not need four screens. Removing things made the app&nbsp;clearer.</p></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span><div><h3>AI needs clear&nbsp;decisions</h3><p class="body">Claude was fast, but the app only worked well when I set clear rules: who sees what, who can edit, what stays&nbsp;private.</p></div></div>
+    </div>
+  </section>
+
+  <section class="wrap next" aria-label="Next project">
+    <div class="next-card">
+      <div class="ph">Flight booking&nbsp;app</div>
+      <div class="text">
+        <span class="eyebrow" style="font-size: 13px">Next project</span>
+        <span class="title">Flight booking app</span>
+        <span class="meta">UX · Course project · Coming&nbsp;soon</span>
+      </div>
+    </div>
+    <a class="back" href="../index.html#work">← All work</a>
+  </section>
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <h2><span class="en">Let’s talk</span><span class="pt">Vamos conversar</span></h2>
+        <p><span class="en">Open to remote UX and product design&nbsp;roles.</span><span class="pt">Aberta a vagas remotas de UX e product&nbsp;design.</span></p>
+      </div>
+      <div class="contact-links">
+        <a class="primary" href="mailto:monike.nika@gmail.com">monike.nika@gmail.com</a>
+        <a href="https://www.linkedin.com/in/monikepereira" target="_blank" rel="noopener">LinkedIn&nbsp;↗</a>
+        <a href="https://www.behance.net/monikefp" target="_blank" rel="noopener">Behance&nbsp;↗</a>
+      </div>
+    </div>
+    <p class="copy">© 2026 Monike Pereira</p>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
