@@ -159,6 +159,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .pair figure, .shots figure, .big-shot { margin: 0; display: flex; flex-direction: column; gap: 10px; }
 .pair img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; background: var(--soft); }
+.pair.contain img { object-fit: contain; padding: 12px; border: 1px solid var(--line); }
 .pair figcaption { font-size: 14px; font-weight: 600; color: var(--muted); }
 
 .big-shot img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 16px; border: 1px solid var(--line); }
