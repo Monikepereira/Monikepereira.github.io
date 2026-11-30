@@ -56,6 +56,8 @@ html:not(.pt) .pt, html.pt .en { display: none !important; }
 /* ---------- Botões e etiquetas ---------- */
 .btn { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px; font-size: 16px; font-weight: 600; text-decoration: none; background: var(--ink); color: #fff; }
 .btn:hover { background: var(--ink-2); color: #fff; }
+.btn-ghost { background: #fff; color: var(--ink); border: 1px solid var(--line-2); }
+.btn-ghost:hover { background: var(--soft); color: var(--ink); }
 .chip { display: inline-block; align-self: flex-start; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--soft); color: var(--ink-2); }
 .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .back { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 500; color: var(--muted); text-decoration: none; }
