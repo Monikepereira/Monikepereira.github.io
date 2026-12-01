@@ -188,6 +188,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .steps .icon-box { width: 48px; height: 48px; }
 .steps strong { display: block; font-size: 18px; font-weight: 700; margin-bottom: 6px; }
 .steps span { font-size: 15px; color: var(--muted); }
+.stack { display: flex; flex-direction: column; gap: 16px; }
 
 .next { padding-top: 40px; padding-bottom: 96px; border-top: 1px solid var(--line); margin-top: 96px; display: flex; flex-direction: column; gap: 16px; }
 .next-card { display: flex; flex-wrap: wrap; border: 1px solid var(--line-2); border-radius: 16px; overflow: hidden; }
@@ -198,7 +199,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 
 /* ---------- About ---------- */
 .about { padding-top: 72px; padding-bottom: 112px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; }
-.about .photo { flex: 0 1 380px; width: 380px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; background: var(--soft); position: sticky; top: 32px; }
+.about .photo { flex: 0 1 280px; width: 280px; aspect-ratio: 1 / 1; object-fit: cover; object-position: center top; border-radius: 16px; background: var(--soft); position: sticky; top: 32px; }
 .about .text { flex: 1 1 420px; display: flex; flex-direction: column; gap: 24px; max-width: 640px; }
 .about h1 { font-size: 48px; line-height: 1.1; font-weight: 700; }
 .about .lead { font-size: 20px; color: var(--ink-2); }
@@ -304,7 +305,14 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
   .next-card .title { font-size: 22px; }
 
   .about { padding-top: 32px; padding-bottom: 72px; gap: 32px; }
-  .about .photo { flex-basis: 100%; width: 100%; position: static; }
+  .about .photo { flex-basis: auto; width: 200px; position: static; }
   .about h1 { font-size: 34px; }
   .about .lead { font-size: 17px; }
+}
+
+/* Under the hood: on the phone the 3 steps stack, icon on the left */
+@media (max-width: 760px) {
+  .flow li { flex: 0 0 100%; display: grid; grid-template-columns: 48px 1fr; column-gap: 16px; row-gap: 2px; text-align: left; align-items: center; }
+  .flow .icon-box { grid-row: span 2; width: 48px; height: 48px; }
+  .flow .name, .flow .num { grid-column: 2; }
 }
