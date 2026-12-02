@@ -383,3 +383,12 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 760px) { .old-cover video { border-radius: 12px; } }
 .card .thumb.thumb-dark { background: #000; }
 .card .thumb.thumb-dark img { object-fit: contain; }
+/* Home: topo mais curto, título em 2 linhas, mesmo espaço acima e abaixo */
+.hero { padding-top: 56px; padding-bottom: 56px; }
+.hero h1 { max-width: none; font-size: 52px; }
+/* Cards: tipo, ano e título acima da imagem */
+.card .meta { order: 1; }
+.card h3 { order: 2; margin-bottom: 4px; }
+.card .thumb { order: 3; }
+@media (max-width: 1000px) { .br-desk { display: none; } .hero h1 { max-width: 820px; } }
+@media (max-width: 760px) { .hero { padding-top: 32px; padding-bottom: 32px; } .hero h1 { font-size: 34px; } }
