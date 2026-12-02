@@ -421,3 +421,6 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .card { gap: 2px; }
 .card h3 { margin-bottom: 10px; line-height: 1.25; }
 .card .meta { line-height: 1.4; }
+/* Mesmo espaço acima e abaixo de "All projects" */
+.work { gap: 56px; }
+@media (max-width: 760px) { .work { gap: 32px; } .featured { padding-bottom: 32px; } }
