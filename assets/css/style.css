@@ -379,3 +379,5 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .gallery.cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 @media (max-width: 760px) { .gallery.cols-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .gallery.reels figure { background: transparent; }
+.old-cover video { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; display: block; }
+@media (max-width: 760px) { .old-cover video { border-radius: 12px; } }
