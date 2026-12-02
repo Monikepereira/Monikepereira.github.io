@@ -348,3 +348,9 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .card .thumb.contain img { object-fit: contain; padding: 12px; }
 .gallery.same-h figure { background: #fff; }
 .gallery.same-h img { aspect-ratio: 7 / 8; object-fit: contain; background: #fff; }
+.video-file { width: 100%; max-width: 560px; border-radius: 12px; overflow: hidden; background: #000; }
+.video-file video { width: 100%; height: 100%; display: block; }
+.gallery video { width: 100%; height: auto; display: block; border-radius: 12px; background: var(--soft); }
+.gallery.reels figure { aspect-ratio: 9 / 16; padding: 0; background: var(--soft); overflow: hidden; }
+.gallery.reels video { width: 100%; height: 100%; object-fit: contain; border-radius: 0; }
+.gallery.cols-2 video { max-width: 560px; }
