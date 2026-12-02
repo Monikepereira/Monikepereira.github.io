@@ -373,3 +373,5 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 
 /* Cards: borda fina e sombra leve para destacar fundos brancos */
 .card .thumb { border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(24,24,27,.04), 0 6px 18px rgba(24,24,27,.07); }
+.video.w45 { max-width: 45%; }
+@media (max-width: 760px) { .video.w45 { max-width: 100%; } }
