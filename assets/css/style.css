@@ -42,8 +42,8 @@ html:not(.pt) .pt, html.pt .en { display: none !important; }
 .site-header { border-bottom: 1px solid var(--line); background: #fff; }
 .site-header .wrap { padding-top: 20px; padding-bottom: 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-.brand-logo { width: 44px; height: 44px; border-radius: 8px; background: var(--placeholder); display: flex; align-items: center; justify-content: center; font-size: 11px; color: var(--muted); flex-shrink: 0; }
-.brand-name { font-size: 18px; font-weight: 600; white-space: nowrap; }
+.brand-logo { height: 44px; width: auto; display: block; flex-shrink: 0; }
+.brand-mark { display: none; }
 .header-right { display: flex; align-items: center; gap: 32px; }
 .main-nav { display: flex; gap: 32px; font-size: 16px; font-weight: 500; }
 .main-nav a { text-decoration: none; padding: 10px 0; }
@@ -228,16 +228,14 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 
 @media (max-width: 380px) {
   .brand { gap: 8px; }
-  .brand-logo { width: 36px !important; height: 36px !important; }
-  .brand-name { font-size: 15px !important; }
+  .brand-logo { height: 36px !important; width: auto !important; }
   .lang button { min-width: 38px !important; }
 }
 
 @media (max-width: 760px) {
   :root { --pad: 20px; }
   .site-header .wrap { padding-top: 14px; padding-bottom: 14px; }
-  .brand-logo { width: 40px; height: 40px; }
-  .brand-name { font-size: 16px; }
+  .brand-logo { height: 40px; width: auto; }
   .header-right { gap: 8px; }
   .menu-btn { display: inline-flex; }
   .main-nav { display: none; position: absolute; left: 0; right: 0; top: 69px; background: #fff; border-bottom: 1px solid var(--line); flex-direction: column; gap: 0; padding: 8px var(--pad) 16px; z-index: 5; }
@@ -424,3 +422,11 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 /* Mesmo espaço acima e abaixo de "All projects" */
 .work { gap: 56px; }
 @media (max-width: 760px) { .work { gap: 32px; } .featured { padding-bottom: 32px; } }
+
+@media (max-width: 440px) {
+  .brand-logo.brand-full { height: 30px !important; }
+}
+@media (max-width: 359px) {
+  .brand-full { display: none; }
+  .brand-mark { display: block; }
+}
