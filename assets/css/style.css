@@ -472,3 +472,35 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
   .l-m, .pear, .l-nome, .opening-text { animation: none !important; }
   .l-pera, .l-cortada { transition: none; }
 }
+
+/* ---------- Cores da marca (verde #025023 + amarelo da pera) ---------- */
+:root { --brand: #025023; --brand-2: #03692F; --brand-dark: #013A19; --brand-soft: #E9F4EC; --pear: #F4B70B; --pear-soft: #FDF1BA; }
+a:hover { color: var(--brand); }
+:focus-visible { outline-color: var(--brand); }
+.lang button[aria-pressed="true"] { background: var(--brand); }
+.btn { background: var(--brand); }
+.btn:hover { background: var(--brand-2); }
+.btn-ghost { background: #fff; color: var(--brand); border-color: var(--brand); }
+.btn-ghost:hover { background: var(--brand-soft); color: var(--brand); }
+.filters button:hover { border-color: var(--brand); }
+.filters button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); }
+.chip { background: var(--brand-soft); color: var(--brand); }
+.eyebrow { color: var(--brand); }
+.main-nav a[aria-current="page"] { text-decoration-color: var(--pear); text-decoration-thickness: 3px; }
+.featured .more { color: var(--brand); text-decoration-color: var(--pear); text-decoration-thickness: 2px; }
+a.card:hover h3 { color: var(--brand); text-decoration-color: var(--pear); }
+.site-footer { background: var(--brand-dark); }
+.contact-links a { border-color: #5C8A6C; }
+.contact-links a:hover { border-color: #fff; }
+.contact-links a.primary { background: var(--pear); border-color: var(--pear); color: var(--brand-dark); }
+
+/* ---------- Menu do celular: abre do lado do botão, com os filtros dos projetos ---------- */
+.sub-nav { display: none; }
+@media (max-width: 760px) {
+  .main-nav { left: auto; right: 12px; top: calc(100% - 8px); width: min(280px, calc(100vw - 24px)); max-height: calc(100svh - 90px); overflow-y: auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 32px rgba(0,0,0,.12); padding: 8px 20px 12px; }
+  .site-header .wrap { position: relative; }
+  .main-nav.open .sub-nav { display: flex; flex-direction: column; margin: 0 0 8px 2px; padding-left: 14px; border-left: 2px solid var(--brand-soft); }
+  .main-nav .sub-nav a { font-size: 16px; padding: 7px 0; color: var(--ink-2); }
+  .main-nav .sub-nav a:hover { color: var(--brand); }
+}
+.home-opening #work { scroll-margin-top: 88px; }
