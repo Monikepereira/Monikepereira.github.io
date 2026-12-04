@@ -436,7 +436,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .home-opening.scrolled .site-header .brand { opacity: 1; visibility: visible; }
 .home-opening .site-header { position: sticky; top: 0; z-index: 20; }
 .opening { min-height: calc(100svh - 85px); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px var(--pad, 24px) 56px; background: #fff; overflow: hidden; }
-.stage { position: relative; width: min(980px, 90vw); aspect-ratio: 2410 / 840; perspective: 1400px; }
+.stage { position: relative; width: min(735px, 68vw); aspect-ratio: 2410 / 840; perspective: 1400px; }
 .layer { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; user-select: none; }
 .pear { position: absolute; left: 26%; top: 0; width: 22.5%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; transform-style: preserve-3d; -webkit-tap-highlight-color: transparent; }
 .pear .layer { left: -115.56%; width: 444.4%; max-width: none; }
@@ -446,6 +446,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .l-m { animation: mDrop .9s cubic-bezier(.3,1.4,.5,1) both; transform-origin: 20% 100%; }
 .pear { animation: pearFall 1s .55s cubic-bezier(.35,1.3,.5,1) both; transform-origin: 35% 2%; }
 .l-nome { animation: fadeUp .8s 1.2s ease-out both; }
+.pear.landed { animation: none; }
 .pear.swing { animation: swing 1.6s ease-in-out; }
 .l-pera, .l-cortada { backface-visibility: hidden; transition: transform .7s cubic-bezier(.5,0,.3,1); transform-origin: 37.2% 50%; }
 .pear .l-pera, .pear .l-cortada { transform-origin: 37.2% 50%; }
@@ -464,7 +465,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .featured { margin-top: 64px; }
 @media (max-width: 760px) {
   .opening { min-height: calc(100svh - 69px); padding-top: 24px; }
-  .stage { width: 94vw; }
+  .stage { width: 80vw; }
   .opening-text { margin-top: 28px; }
 }
 @media (prefers-reduced-motion: reduce) {
