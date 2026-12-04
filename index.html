@@ -14,15 +14,15 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/brand/favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/style.css?v=202612032345">
+<link rel="stylesheet" href="assets/css/style.css?v=202612042340">
 </head>
-<body>
+<body class="home-opening">
 <a class="skip" href="#content"><span class="en">Skip to content</span><span class="pt">Pular para o conteúdo</span></a>
 
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
-      <img class="brand-logo brand-full" src="assets/img/brand/mo-pera-monike-pereira.webp" width="776" height="132" alt="Monike Pereira">
+      <img class="brand-logo brand-full" src="assets/img/brand/mo-pera-monike-pereira.webp" width="793" height="132" alt="Monike Pereira">
       <img class="brand-logo brand-mark" src="assets/img/brand/mo-pera.webp" width="201" height="144" alt="Monike Pereira">
     </a>
     <div class="header-right">
@@ -43,11 +43,23 @@
 </header>
 
 <main id="content">
-  <section class="wrap hero">
-    <p class="eyebrow"><span class="en">UX &amp; Product Designer · Remote</span><span class="pt">UX &amp; Product Designer · Remoto</span></p>
-    <h1><span class="en">I design apps and digital products<br class="br-desk"> and build them with&nbsp;AI.</span><span class="pt">Eu desenho apps e produtos digitais<br class="br-desk"> e construo com&nbsp;IA.</span></h1>
-    <p class="lead"><span class="en">From books and brands to UX and working&nbsp;apps.</span><span class="pt">De livros e marcas a UX e apps&nbsp;funcionando.</span></p>
+  <section class="opening" aria-label="Monike Pereira">
+    <div class="stage" id="stage">
+      <img class="layer l-m" src="assets/img/brand/abertura/m.webp?v=2" width="2410" height="840" alt="">
+      <button type="button" class="pear" id="pear" aria-pressed="false">
+        <span class="sr"><span class="en">Open the pear</span><span class="pt">Abrir a pera</span></span>
+        <img class="layer l-pera" src="assets/img/brand/abertura/pera.webp?v=2" width="2410" height="840" alt="">
+        <img class="layer l-cortada" src="assets/img/brand/abertura/cortada.webp?v=2" width="2410" height="840" alt="">
+      </button>
+      <img class="layer l-nome" src="assets/img/brand/abertura/nome.webp?v=2" width="2410" height="840" alt="Monike Pereira">
+    </div>
+    <div class="opening-text">
+      <p class="eyebrow"><span class="en">UX &amp; Product Designer · Remote</span><span class="pt">UX &amp; Product Designer · Remoto</span></p>
+      <h1><span class="en">I design apps and digital products and build them with&nbsp;AI.</span><span class="pt">Eu desenho apps e produtos digitais e construo com&nbsp;IA.</span></h1>
+      <a class="see-work" href="#work-start"><span class="en">See my work</span><span class="pt">Ver meus trabalhos</span> <span aria-hidden="true">↓</span></a>
+    </div>
   </section>
+  <div id="work-start"></div>
 
   <section class="wrap featured" aria-label="Featured project">
     <a href="projects/our-tree.html">
@@ -246,5 +258,6 @@
   </div>
 </footer>
 <script src="assets/js/main.js?v=202612022213"></script>
+<script src="assets/js/abertura.js?v=202612042330"></script>
 </body>
 </html>
