@@ -1,11 +1,17 @@
 #!/bin/sh
-# Troca o CV do site pelo PDF que você indicar e publica.
-# Uso: sh atualizar-cv.sh "/caminho/do/novo-cv.pdf"
+# Copia os CVs do Projeto_curriculo (EN e PT) para o site e publica.
+# Uso: sh atualizar-cv.sh
+#      sh atualizar-cv.sh "/caminho/cv-en.pdf" "/caminho/cv-pt.pdf"   (outros arquivos)
 set -e
 cd "$(dirname "$0")"
-[ -f "$1" ] || { echo "Arquivo não encontrado: $1"; exit 1; }
-cp "$1" cv/Monike-Pereira-CV.pdf
-git add cv/Monike-Pereira-CV.pdf
-git commit -m "Update CV"
+EN="${1:-$HOME/claude/Projeto_curriculo/Monike_Pereira_CV_EN.pdf}"
+PT="${2:-$HOME/claude/Projeto_curriculo/Monike_Pereira_CV_PT.pdf}"
+[ -f "$EN" ] || { echo "Arquivo não encontrado: $EN"; exit 1; }
+[ -f "$PT" ] || { echo "Arquivo não encontrado: $PT"; exit 1; }
+cp "$EN" cv/Monike-Pereira-CV.pdf
+cp "$PT" cv/Monike-Pereira-CV-PT.pdf
+chmod 644 cv/*.pdf
+git add cv/Monike-Pereira-CV.pdf cv/Monike-Pereira-CV-PT.pdf
+git commit -m "Update CV" || { echo "Os CVs do site já são iguais aos do Projeto_curriculo."; exit 0; }
 git push
-echo "Pronto. Em cerca de 1 minuto o CV novo estará no site."
+echo "Pronto. Em cerca de 1 minuto os CVs novos estarão no site."
