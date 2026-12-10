@@ -523,3 +523,33 @@ a.card:hover h3 { color: var(--brand); text-decoration-color: var(--pear); }
   .test-card { padding: 18px; }
   .test-quote { font-size: 17px; }
 }
+
+/* ---------- Menu do case (10/12/2026) ---------- */
+.case-nav { position: sticky; top: 0; z-index: 15; background: #fff; border-bottom: 1px solid var(--line); margin-top: 28px; }
+.case-nav ul { list-style: none; margin: 0 auto; padding-top: 0; padding-bottom: 0; display: flex; gap: 32px; overflow-x: auto; scrollbar-width: none; }
+.case-nav ul::-webkit-scrollbar { display: none; }
+.case-nav a { display: block; padding: 14px 0 12px; border-bottom: 2px solid transparent; font-size: 15px; font-weight: 500; color: var(--muted); text-decoration: none; white-space: nowrap; }
+.case-nav a:hover { color: var(--brand); }
+.case-nav a.active { color: var(--brand); border-bottom-color: var(--brand); font-weight: 600; }
+.case-nav + .section { border-top: 0; margin-top: 0; }
+main [id] { scroll-margin-top: 64px; }
+.why { font-size: 15px; line-height: 1.5; color: var(--muted); }
+.why strong { color: var(--brand); font-weight: 600; }
+.insights { display: flex; flex-direction: column; gap: 16px; }
+.insights ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.insights li { display: grid; grid-template-columns: 280px 24px minmax(0, 1fr); align-items: baseline; gap: 12px; padding: 14px 0; border-top: 1px solid var(--line); text-wrap: pretty; }
+.insights li:last-child { border-bottom: 1px solid var(--line); }
+.insights .found { font-weight: 600; }
+.insights .arrow { color: var(--brand); text-align: center; }
+.insights .became { color: var(--ink-2); }
+@media (max-width: 760px) {
+  .case-nav { margin-top: 16px; }
+  .case-nav ul { gap: 24px; }
+  .case-nav a { font-size: 14px; padding: 13px 0 11px; }
+  .insights li { grid-template-columns: 1fr; gap: 2px; }
+  .insights .arrow { display: none; }
+  .insights .became::before { content: "→ "; color: var(--brand); }
+}
+.case-cover .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 24px; }
+@media (max-width: 1024px) { .case-cover .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .case-cover .facts { grid-template-columns: 1fr; row-gap: 0; } }

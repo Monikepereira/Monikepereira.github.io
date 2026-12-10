@@ -14,7 +14,7 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/brand/favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/css/style.css?v=202612101700">
+<link rel="stylesheet" href="../assets/css/style.css?v=202612101900">
 </head>
 <body>
 <a class="skip" href="#content"><span class="en">Skip to content</span><span class="pt">Pular para o conteúdo</span></a>
@@ -54,7 +54,7 @@
 </header>
 
 <main id="content">
-  <section class="wrap case-cover en" lang="en" aria-label="Case cover">
+  <section id="overview" class="wrap case-cover en" lang="en" aria-label="Case cover">
     <a class="back" href="../index.html#work">← All work</a>
     <div class="case-intro">
       <span class="chip">UX &amp; Apps · 2026</span>
@@ -73,12 +73,25 @@
       <div><dt>Status</dt><dd>Live and used by my&nbsp;family</dd></div>
       <div><dt>Tools</dt><dd>Claude Code, Figma, GitHub</dd></div>
       <div><dt>Platform</dt><dd>Web app for phone and computer, in English and&nbsp;Portuguese</dd></div>
+      <div><dt>Team</dt><dd>Me (UX and product), Claude (code) and 6 family members using the&nbsp;app</dd></div>
+      <div><dt>Methods</dt><dd>Competitor review, prototyping in code, testing on real phones, 1 usability&nbsp;test</dd></div>
     </dl>
   </section>
 
-  <section class="wrap section en" lang="en" aria-labelledby="problem-title">
+  <nav class="case-nav en" lang="en" aria-label="On this page">
+    <ul class="wrap">
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#testing">Testing</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#learnings">Learnings</a></li>
+    </ul>
+  </nav>
+
+  <section id="research" class="wrap section en" lang="en" aria-labelledby="problem-title">
     <div class="section-head">
-      <p id="problem-title" class="eyebrow">The problem</p>
+      <p id="problem-title" class="eyebrow">The problem and research</p>
       <h2>It started with my great‑grandfather, who came from&nbsp;Italy.</h2>
       <p class="body-lg">The family story was scattered, and nobody had it all in one&nbsp;place.</p>
     </div>
@@ -89,7 +102,15 @@
     </div>
     <div class="section-head">
       <h3 style="font-size: 28px; font-weight: 700">What I looked at</h3>
-      <p class="body">I tested FamilySearch, the biggest free family tree site. Search was confusing, many people were duplicated, and the design was not&nbsp;inviting.</p>
+      <p class="body">When I started my own tree, I tested FamilySearch, the biggest free family tree site. Search was confusing, many people were duplicated, and it was not very visual. I wanted something simpler and more&nbsp;alive.</p>
+    </div>
+    <div class="insights">
+      <h3 class="steps-title">What I found, and what it&nbsp;became</h3>
+      <ul>
+        <li><span class="found">Hard work to&nbsp;use</span><span class="arrow" aria-hidden="true">→</span><span class="became">Fewer screens and short&nbsp;menus</span></li>
+        <li><span class="found">Hard to see the&nbsp;family</span><span class="arrow" aria-hidden="true">→</span><span class="became">One colour per branch, the whole tree at a&nbsp;glance</span></li>
+        <li><span class="found">Nothing brings people&nbsp;back</span><span class="arrow" aria-hidden="true">→</span><span class="became">Birthday alerts and invites in one&nbsp;tap</span></li>
+      </ul>
     </div>
     <div class="goal">
       <p class="label">Goal</p>
@@ -97,7 +118,7 @@
     </div>
   </section>
 
-  <section class="wrap section en" lang="en" aria-labelledby="process-title">
+  <section id="process" class="wrap section en" lang="en" aria-labelledby="process-title">
     <div class="section-head">
       <p id="process-title" class="eyebrow">The process</p>
       <h2>I prototyped directly in code with AI, in short&nbsp;loops.</h2>
@@ -144,6 +165,7 @@
         <span class="num">01</span>
         <h3>Four screens became one&nbsp;button</h3>
         <p class="body">Moving a tree to the cloud happens only once. A whole flow was too much, so it became one button in the&nbsp;menu.</p>
+        <p class="why"><strong>Why:</strong> Big family tree sites felt like hard work. Fewer steps, less&nbsp;effort.</p>
       </div>
       <div class="pair">
         <figure><img src="../assets/img/our-tree/d1-before.webp" width="1400" height="1050" loading="lazy" alt="Before: four screens to move a tree to the cloud"><figcaption>Before</figcaption></figure>
@@ -155,6 +177,7 @@
         <span class="num">02</span>
         <h3>Top bar and menu, redrawn from my&nbsp;sketch</h3>
         <p class="body">Search jumped between places and the menu was one long list. I sketched a new layout on my phone, and the menu became short&nbsp;groups.</p>
+        <p class="why"><strong>Why:</strong> A long menu is read, not scanned. Families need to find things&nbsp;fast.</p>
       </div>
       <div class="pair">
         <figure><img src="../assets/img/our-tree/d2-before.webp" width="1400" height="1050" loading="lazy" alt="Before: old top bar and a long menu list"><figcaption>Before</figcaption></figure>
@@ -166,6 +189,7 @@
         <span class="num">03</span>
         <h3>Quieter&nbsp;messages</h3>
         <p class="body">Black pop‑up boxes interrupted all the time. Now the app only speaks up when something is not visible on the screen, in a light&nbsp;style.</p>
+        <p class="why"><strong>Why:</strong> Pop‑ups made the app feel technical. A family app should feel&nbsp;calm.</p>
       </div>
       <div class="pair">
         <figure><img src="../assets/img/our-tree/d3-before.webp" width="1400" height="1050" loading="lazy" alt="Before: a black pop-up says Colours on"><figcaption>Before</figcaption></figure>
@@ -192,34 +216,7 @@
     <a class="btn" style="align-self: flex-start" href="https://nossaarvore.vercel.app" target="_blank" rel="noopener">Open the live app&nbsp;↗</a>
   </section>
 
-  <section class="wrap section en" lang="en" aria-labelledby="tech-title">
-    <div class="section-head">
-      <p id="tech-title" class="eyebrow">Under the hood</p>
-      <h2>A real product, not just a&nbsp;prototype.</h2>
-      <p class="body-lg">Claude wrote the code. I made the product and technical decisions, and I can explain each&nbsp;one.</p>
-    </div>
-    <ol class="loop flow" aria-label="How the data moves">
-        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><span class="name">On the phone</span><span class="num">Saved on the device, works&nbsp;offline</span></li>
-        <li aria-hidden="true" class="arrow">⇄</li>
-        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><span class="name">Automatic sync</span><span class="num">Changes go up when the internet is&nbsp;back</span></li>
-        <li aria-hidden="true" class="arrow">⇄</li>
-        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span><span class="name">In the cloud</span><span class="num">Database, login and photos on&nbsp;Supabase</span></li>
-    </ol>
-    <div class="steps">
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span><div><strong>A real database</strong><span>Postgres, built in 22 steps, one for each new&nbsp;feature.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span><div><strong>No passwords</strong><span>People sign in with a code sent by email. Nothing to&nbsp;forget.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Security rules</strong><span>The database itself checks who can see or change each card: 29 rules on 11&nbsp;tables.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><strong>Privacy by design</strong><span>Roles (admin, editor, viewer), hidden emails and a “Delete my account” option, following privacy&nbsp;laws.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><strong>Automations</strong><span>6 scheduled jobs: email alerts, yearly reminders, photo clean‑up, a 30‑day trash and error&nbsp;reports.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Tested on 4 devices</strong><span>90 automated tests for rules and data, and 63 that click through the app on Chrome, Firefox, Android and&nbsp;iPhone.</span></div></div>
-    </div>
-    <div class="stack">
-      <h3 class="steps-title">Built with</h3>
-      <ul class="tools"><li>React</li><li>TypeScript</li><li>React Flow</li><li>Supabase</li><li>PostgreSQL</li><li>PWA (offline)</li><li>Playwright</li><li>Vercel</li></ul>
-    </div>
-  </section>
-
-  <section class="wrap section en" lang="en" aria-labelledby="testing-title">
+  <section id="testing" class="wrap section en" lang="en" aria-labelledby="testing-title">
     <div class="section-head">
       <p id="testing-title" class="eyebrow">User testing</p>
       <h2>One test, eight changes in two&nbsp;days.</h2>
@@ -304,15 +301,15 @@
     <p class="test-note">Also from her notes: on the phone, the “How it works” slides now move with a&nbsp;swipe.</p>
   </section>
 
-  <section class="wrap section en" lang="en" aria-labelledby="results-title">
+  <section id="results" class="wrap section en" lang="en" aria-labelledby="results-title">
     <div class="section-head">
       <p id="results-title" class="eyebrow">Results and next steps</p>
       <h2>Live, and already used by my&nbsp;family.</h2>
     </div>
     <div class="results-row">
       <dl class="stats">
-        <div><dt>family members using&nbsp;it</dt><dd>4</dd></div>
-        <div><dt>more invited, about to&nbsp;join</dt><dd>2</dd></div>
+        <div><dt>family members using&nbsp;it</dt><dd>6</dd></div>
+        <div><dt>changes after the&nbsp;test</dt><dd>8</dd></div>
       </dl>
       <div class="note-box"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span><div><h3>Why it’s free</h3><p>I built Our Tree as a UX experiment and for my own family. If more families start using it, it stays free, and I’ll pay for a bigger server to hold more trees and&nbsp;photos.</p></div></div>
     </div>
@@ -324,13 +321,40 @@
     </div>
   </section>
 
-  <section class="wrap section en" lang="en" aria-labelledby="learned-title">
+  <section class="wrap section en" lang="en" aria-labelledby="tech-title">
+    <div class="section-head">
+      <p id="tech-title" class="eyebrow">Under the hood</p>
+      <h2>A real product, not just a&nbsp;prototype.</h2>
+      <p class="body-lg">Claude wrote the code. I made the product and technical decisions, and I can explain each&nbsp;one.</p>
+    </div>
+    <ol class="loop flow" aria-label="How the data moves">
+        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><span class="name">On the phone</span><span class="num">Saved on the device, works&nbsp;offline</span></li>
+        <li aria-hidden="true" class="arrow">⇄</li>
+        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><span class="name">Automatic sync</span><span class="num">Changes go up when the internet is&nbsp;back</span></li>
+        <li aria-hidden="true" class="arrow">⇄</li>
+        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span><span class="name">In the cloud</span><span class="num">Database, login and photos on&nbsp;Supabase</span></li>
+    </ol>
+    <div class="steps">
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span><div><strong>A real database</strong><span>Postgres, built in 22 steps, one for each new&nbsp;feature.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span><div><strong>No passwords</strong><span>People sign in with a code sent by email. Nothing to&nbsp;forget.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Security rules</strong><span>The database itself checks who can see or change each card: 29 rules on 11&nbsp;tables.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><strong>Privacy by design</strong><span>Roles (admin, editor, viewer), hidden emails and a “Delete my account” option, following privacy&nbsp;laws.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><strong>Automations</strong><span>6 scheduled jobs: email alerts, yearly reminders, photo clean‑up, a 30‑day trash and error&nbsp;reports.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Tested on 4 devices</strong><span>90 automated tests for rules and data, and 63 that click through the app on Chrome, Firefox, Android and&nbsp;iPhone.</span></div></div>
+    </div>
+    <div class="stack">
+      <h3 class="steps-title">Built with</h3>
+      <ul class="tools"><li>React</li><li>TypeScript</li><li>React Flow</li><li>Supabase</li><li>PostgreSQL</li><li>PWA (offline)</li><li>Playwright</li><li>Vercel</li></ul>
+    </div>
+  </section>
+
+  <section id="learnings" class="wrap section en" lang="en" aria-labelledby="learned-title">
     <div class="section-head">
       <p id="learned-title" class="eyebrow">What I learned</p>
       <h2>Three things I will take to the next&nbsp;project.</h2>
     </div>
     <div class="trio">
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><div><h3>Test on real phones&nbsp;early</h3><p class="body">The real app on my phone showed problems no prototype would have&nbsp;shown.</p></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><div><h3>Real app over&nbsp;prototype</h3><p class="body">The tree has no fixed path, so in Figma I would have to draw every interaction by hand. Building it in code with Claude let people test the real thing, working live. I tested a Figma prototype on another project, and the difference was&nbsp;big.</p></div></div>
       <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12h8"/></svg></span><div><h3>Simpler is often&nbsp;better</h3><p class="body">A flow used only once does not need four screens. Removing things made the app&nbsp;clearer.</p></div></div>
       <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span><div><h3>AI needs clear&nbsp;decisions</h3><p class="body">Claude was fast, but the app only worked well when I set clear rules: who sees what, who can edit, what stays&nbsp;private.</p></div></div>
     </div>
@@ -349,7 +373,7 @@
   </section>
 
   <!-- Versão em português (05/12/2026) -->
-  <section class="wrap case-cover pt" lang="pt-BR" aria-label="Capa do case">
+  <section id="overview-pt" class="wrap case-cover pt" lang="pt-BR" aria-label="Capa do case">
     <a class="back" href="../index.html#work">← Todos os trabalhos</a>
     <div class="case-intro">
       <span class="chip">UX e Apps · 2026</span>
@@ -367,13 +391,26 @@
       <div><dt>Papel</dt><dd>UX e design de produto, decisões e testes. O Claude escreveu o&nbsp;código.</dd></div>
       <div><dt>Status</dt><dd>No ar e em uso pela minha&nbsp;família</dd></div>
       <div><dt>Ferramentas</dt><dd>Claude Code, Figma, GitHub</dd></div>
-      <div><dt>Plataforma</dt><dd>App web para celular e computador, em português e&nbsp;inglês.</dd></div>
+      <div><dt>Plataforma</dt><dd>App web para celular e computador, em português e&nbsp;inglês</dd></div>
+      <div><dt>Equipe</dt><dd>Eu (UX e produto), Claude (código) e 6 pessoas da família usando o&nbsp;app</dd></div>
+      <div><dt>Métodos</dt><dd>Análise de concorrente, protótipo em código, testes em celulares de verdade, 1 teste de&nbsp;usabilidade</dd></div>
     </dl>
   </section>
 
-  <section class="wrap section pt" lang="pt-BR" aria-labelledby="problem-title-pt">
+  <nav class="case-nav pt" lang="pt-BR" aria-label="Nesta página">
+    <ul class="wrap">
+      <li><a href="#overview-pt">Visão geral</a></li>
+      <li><a href="#research-pt">Pesquisa</a></li>
+      <li><a href="#process-pt">Processo</a></li>
+      <li><a href="#testing-pt">Teste</a></li>
+      <li><a href="#results-pt">Resultados</a></li>
+      <li><a href="#learnings-pt">Aprendizados</a></li>
+    </ul>
+  </nav>
+
+  <section id="research-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="problem-title-pt">
     <div class="section-head">
-      <p id="problem-title-pt" class="eyebrow">O problema</p>
+      <p id="problem-title-pt" class="eyebrow">O problema e a pesquisa</p>
       <h2>Começou com meu bisavô, que veio da&nbsp;Itália.</h2>
       <p class="body-lg">A história da família estava espalhada, e ninguém tinha tudo num só&nbsp;lugar.</p>
     </div>
@@ -384,7 +421,15 @@
     </div>
     <div class="section-head">
       <h3 style="font-size: 28px; font-weight: 700">O que eu analisei</h3>
-      <p class="body">Testei o FamilySearch, o maior site gratuito de árvores genealógicas. A busca era confusa, muitas pessoas estavam duplicadas e o visual não era&nbsp;convidativo.</p>
+      <p class="body">Quando comecei a montar a minha árvore, testei o FamilySearch, o maior site gratuito de árvores genealógicas. A busca era confusa, muitas pessoas estavam duplicadas e era pouco visual. Eu queria algo mais simples e mais&nbsp;vivo.</p>
+    </div>
+    <div class="insights">
+      <h3 class="steps-title">O que descobri, e no que&nbsp;virou</h3>
+      <ul>
+        <li><span class="found">Difícil de&nbsp;usar</span><span class="arrow" aria-hidden="true">→</span><span class="became">Menos telas e menus&nbsp;curtos</span></li>
+        <li><span class="found">Difícil ver a&nbsp;família</span><span class="arrow" aria-hidden="true">→</span><span class="became">Uma cor por ramo, a árvore inteira de uma&nbsp;vez</span></li>
+        <li><span class="found">Nada faz a família&nbsp;voltar</span><span class="arrow" aria-hidden="true">→</span><span class="became">Aviso de aniversários e convite com um&nbsp;toque</span></li>
+      </ul>
     </div>
     <div class="goal">
       <p class="label">Objetivo</p>
@@ -392,7 +437,7 @@
     </div>
   </section>
 
-  <section class="wrap section pt" lang="pt-BR" aria-labelledby="process-title-pt">
+  <section id="process-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="process-title-pt">
     <div class="section-head">
       <p id="process-title-pt" class="eyebrow">O processo</p>
       <h2>Prototipei direto no código com IA, em ciclos&nbsp;curtos.</h2>
@@ -439,6 +484,7 @@
         <span class="num">01</span>
         <h3>Quatro telas viraram um&nbsp;botão</h3>
         <p class="body">Levar a árvore para a nuvem acontece uma vez só. Um fluxo inteiro era demais, então virou um botão no&nbsp;menu.</p>
+        <p class="why"><strong>Por quê:</strong> Os grandes sites de árvore davam trabalho. Menos passos, menos&nbsp;esforço.</p>
       </div>
       <div class="pair">
         <figure><img src="../assets/img/our-tree/pt/d1-before.webp" width="1400" height="1050" loading="lazy" alt="Antes: quatro telas para levar a árvore para a nuvem"><figcaption>Antes</figcaption></figure>
@@ -450,6 +496,7 @@
         <span class="num">02</span>
         <h3>Topo e menu, redesenhados a partir do meu&nbsp;rascunho</h3>
         <p class="body">A busca mudava de lugar e o menu era uma lista comprida. Rabisquei um novo layout no celular, e o menu virou grupos&nbsp;curtos.</p>
+        <p class="why"><strong>Por quê:</strong> Um menu longo a gente lê, não bate o olho. A família precisa achar as coisas&nbsp;rápido.</p>
       </div>
       <div class="pair">
         <figure><img src="../assets/img/our-tree/pt/d2-before.webp" width="1400" height="1050" loading="lazy" alt="Antes: o topo antigo e um menu em lista comprida"><figcaption>Antes</figcaption></figure>
@@ -461,6 +508,7 @@
         <span class="num">03</span>
         <h3>Recados mais&nbsp;discretos</h3>
         <p class="body">Caixas pretas de aviso interrompiam o tempo todo. Agora o app só avisa quando algo não aparece na tela, num estilo&nbsp;leve.</p>
+        <p class="why"><strong>Por quê:</strong> Os avisos deixavam o app com cara técnica. Um app de família deve ser&nbsp;tranquilo.</p>
       </div>
       <div class="pair">
         <figure><img src="../assets/img/our-tree/pt/d3-before.webp" width="1400" height="1050" loading="lazy" alt="Antes: uma caixa preta avisa que as cores foram ligadas"><figcaption>Antes</figcaption></figure>
@@ -487,34 +535,7 @@
     <a class="btn" style="align-self: flex-start" href="https://nossaarvore.vercel.app" target="_blank" rel="noopener">Abrir o app&nbsp;↗</a>
   </section>
 
-  <section class="wrap section pt" lang="pt-BR" aria-labelledby="tech-title-pt">
-    <div class="section-head">
-      <p id="tech-title-pt" class="eyebrow">Por dentro</p>
-      <h2>Um produto de verdade, não só um&nbsp;protótipo.</h2>
-      <p class="body-lg">O Claude escreveu o código. Eu tomei as decisões de produto e as técnicas, e sei explicar cada&nbsp;uma.</p>
-    </div>
-    <ol class="loop flow" aria-label="Como os dados circulam">
-        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><span class="name">No celular</span><span class="num">Salvo no aparelho, funciona sem&nbsp;internet</span></li>
-        <li aria-hidden="true" class="arrow">⇄</li>
-        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><span class="name">Sincronização automática</span><span class="num">As mudanças sobem quando a internet&nbsp;volta</span></li>
-        <li aria-hidden="true" class="arrow">⇄</li>
-        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span><span class="name">Na nuvem</span><span class="num">Banco de dados, login e fotos no&nbsp;Supabase</span></li>
-    </ol>
-    <div class="steps">
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span><div><strong>Um banco de dados de verdade</strong><span>Postgres, construído em 22 etapas, uma para cada função&nbsp;nova.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span><div><strong>Sem senhas</strong><span>A pessoa entra com um código enviado por e‑mail. Nada para&nbsp;esquecer.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Regras de segurança</strong><span>O próprio banco confere quem pode ver ou mudar cada card: 29 regras em 11&nbsp;tabelas.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><strong>Privacidade desde o início</strong><span>Papéis (admin, editor, leitor), e‑mails escondidos e a opção “Apagar minha conta”, seguindo as leis de&nbsp;privacidade.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><strong>Automações</strong><span>6 tarefas agendadas: alertas por e‑mail, lembretes anuais, limpeza de fotos, lixeira de 30 dias e relatórios de&nbsp;erros.</span></div></div>
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Testado em 4 aparelhos</strong><span>90 testes automáticos para regras e dados, e 63 que clicam pelo app no Chrome, Firefox, Android e&nbsp;iPhone.</span></div></div>
-    </div>
-    <div class="stack">
-      <h3 class="steps-title">Feito com</h3>
-      <ul class="tools"><li>React</li><li>TypeScript</li><li>React Flow</li><li>Supabase</li><li>PostgreSQL</li><li>PWA (sem internet)</li><li>Playwright</li><li>Vercel</li></ul>
-    </div>
-  </section>
-
-  <section class="wrap section pt" lang="pt-BR" aria-labelledby="testing-title-pt">
+  <section id="testing-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="testing-title-pt">
     <div class="section-head">
       <p id="testing-title-pt" class="eyebrow">Teste com usuária</p>
       <h2>Um teste, oito mudanças em dois&nbsp;dias.</h2>
@@ -599,15 +620,15 @@
     <p class="test-note">Também das anotações dela: no celular, os slides do “Como funciona” agora passam com o&nbsp;dedo.</p>
   </section>
 
-  <section class="wrap section pt" lang="pt-BR" aria-labelledby="results-title-pt">
+  <section id="results-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="results-title-pt">
     <div class="section-head">
       <p id="results-title-pt" class="eyebrow">Resultados e próximos passos</p>
       <h2>No ar, e já em uso pela minha&nbsp;família.</h2>
     </div>
     <div class="results-row">
       <dl class="stats">
-        <div><dt>parentes&nbsp;usando</dt><dd>4</dd></div>
-        <div><dt>convidados, quase&nbsp;entrando</dt><dd>2</dd></div>
+        <div><dt>parentes&nbsp;usando</dt><dd>6</dd></div>
+        <div><dt>mudanças após o&nbsp;teste</dt><dd>8</dd></div>
       </dl>
       <div class="note-box"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span><div><h3>Por que é grátis</h3><p>Criei o Nossa Árvore como um experimento de UX e para a minha família. Se mais famílias começarem a usar, ele continua grátis, e eu pago um servidor maior para guardar mais árvores e&nbsp;fotos.</p></div></div>
     </div>
@@ -619,13 +640,40 @@
     </div>
   </section>
 
-  <section class="wrap section pt" lang="pt-BR" aria-labelledby="learned-title-pt">
+  <section class="wrap section pt" lang="pt-BR" aria-labelledby="tech-title-pt">
+    <div class="section-head">
+      <p id="tech-title-pt" class="eyebrow">Por dentro</p>
+      <h2>Um produto de verdade, não só um&nbsp;protótipo.</h2>
+      <p class="body-lg">O Claude escreveu o código. Eu tomei as decisões de produto e as técnicas, e sei explicar cada&nbsp;uma.</p>
+    </div>
+    <ol class="loop flow" aria-label="Como os dados circulam">
+        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><span class="name">No celular</span><span class="num">Salvo no aparelho, funciona sem&nbsp;internet</span></li>
+        <li aria-hidden="true" class="arrow">⇄</li>
+        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/></svg></span><span class="name">Sincronização automática</span><span class="num">As mudanças sobem quando a internet&nbsp;volta</span></li>
+        <li aria-hidden="true" class="arrow">⇄</li>
+        <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span><span class="name">Na nuvem</span><span class="num">Banco de dados, login e fotos no&nbsp;Supabase</span></li>
+    </ol>
+    <div class="steps">
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></span><div><strong>Um banco de dados de verdade</strong><span>Postgres, construído em 22 etapas, uma para cada função&nbsp;nova.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span><div><strong>Sem senhas</strong><span>A pessoa entra com um código enviado por e‑mail. Nada para&nbsp;esquecer.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Regras de segurança</strong><span>O próprio banco confere quem pode ver ou mudar cada card: 29 regras em 11&nbsp;tabelas.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><strong>Privacidade desde o início</strong><span>Papéis (admin, editor, leitor), e‑mails escondidos e a opção “Apagar minha conta”, seguindo as leis de&nbsp;privacidade.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><strong>Automações</strong><span>6 tarefas agendadas: alertas por e‑mail, lembretes anuais, limpeza de fotos, lixeira de 30 dias e relatórios de&nbsp;erros.</span></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Testado em 4 aparelhos</strong><span>90 testes automáticos para regras e dados, e 63 que clicam pelo app no Chrome, Firefox, Android e&nbsp;iPhone.</span></div></div>
+    </div>
+    <div class="stack">
+      <h3 class="steps-title">Feito com</h3>
+      <ul class="tools"><li>React</li><li>TypeScript</li><li>React Flow</li><li>Supabase</li><li>PostgreSQL</li><li>PWA (sem internet)</li><li>Playwright</li><li>Vercel</li></ul>
+    </div>
+  </section>
+
+  <section id="learnings-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="learned-title-pt">
     <div class="section-head">
       <p id="learned-title-pt" class="eyebrow">O que aprendi</p>
       <h2>Três coisas que vou levar para o próximo&nbsp;projeto.</h2>
     </div>
     <div class="trio">
-      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><div><h3>Testar cedo em celulares de&nbsp;verdade</h3><p class="body">O app de verdade no meu celular mostrou problemas que nenhum protótipo&nbsp;mostraria.</p></div></div>
+      <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><div><h3>App real em vez de&nbsp;protótipo</h3><p class="body">A árvore não tem um caminho fixo, então no Figma eu teria que desenhar cada interação à mão. Em código, com o Claude, as pessoas testaram o app de verdade, funcionando. Testei um protótipo no Figma em outro projeto, e a diferença foi&nbsp;grande.</p></div></div>
       <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12h8"/></svg></span><div><h3>Mais simples costuma ser&nbsp;melhor</h3><p class="body">Um fluxo usado uma vez só não precisa de quatro telas. Tirar coisas deixou o app mais&nbsp;claro.</p></div></div>
       <div><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span><div><h3>A IA precisa de decisões&nbsp;claras</h3><p class="body">O Claude foi rápido, mas o app só funcionou bem quando eu defini regras claras: quem vê o quê, quem pode editar, o que fica&nbsp;privado.</p></div></div>
     </div>
@@ -663,5 +711,6 @@
   </div>
 </footer>
 <script src="../assets/js/main.js?v=202612050145"></script>
+<script src="../assets/js/case-nav.js?v=1"></script>
 </body>
 </html>
