@@ -659,3 +659,10 @@ a.card:hover .go .ico { transform: translateX(4px); }
 .copy-email .copied:empty { display: none; }
 .copy-email.is-copied .copied { opacity: 1; transform: translate(-50%, 0); }
 .copy-email { --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E"); }
+
+/* Menu do case (11/12, escolha dela: opção A): fundo amarelinho, item ativo com sublinhado verde, mouse com sublinhado clarinho */
+.case-nav { background: #FFF6D6; border-bottom: 0; box-shadow: 0 4px 12px rgba(2,80,35,.08); }
+.case-nav a { color: #5B5A3F; font-weight: 600; border-bottom: 3px solid transparent; padding: 15px 0 12px; transition: border-color .18s ease, color .18s ease; }
+.case-nav a:hover { color: var(--brand); border-bottom-color: rgba(2,80,35,.35); }
+.case-nav a.active { color: var(--brand); border-bottom-color: var(--brand); font-weight: 700; }
+@media (max-width: 760px) { .case-nav a { padding: 13px 0 10px; } }
