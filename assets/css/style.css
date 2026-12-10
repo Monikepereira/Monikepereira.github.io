@@ -436,7 +436,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .home-opening.scrolled .site-header .brand { opacity: 1; visibility: visible; }
 .home-opening .site-header { position: sticky; top: 0; z-index: 20; }
 .opening { min-height: calc(100svh - 85px); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px var(--pad, 24px) 56px; background: #fff; overflow: hidden; }
-.stage { --pl: 26.75; --pw: 18.18; --pc: 35.85%; position: relative; width: min(735px, 68vw); aspect-ratio: 2400 / 1000; perspective: 1400px; }
+.stage { --pl: 26.75; --pw: 18.18; --pc: 35.85%; position: relative; width: min(600px, 56vw); aspect-ratio: 2400 / 1000; perspective: 1400px; }
 .layer { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; user-select: none; }
 .pear { position: absolute; left: calc(var(--pl) * 1%); top: 0; width: calc(var(--pw) * 1%); height: 100%; padding: 0; border: 0; background: none; cursor: pointer; transform-style: preserve-3d; -webkit-tap-highlight-color: transparent; }
 .pear .layer { left: calc(var(--pl) / var(--pw) * -100%); width: calc(100 / var(--pw) * 100%); max-width: none; }
@@ -465,7 +465,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 760px) {
   .opening { min-height: calc(100svh - 69px); padding-top: 24px; }
   /* celular: marca vertical, nome embaixo */
-  .stage { --pl: 53.75; --pw: 34.92; --pc: 71.2%; width: min(72vw, 330px); aspect-ratio: 1200 / 1386; }
+  .stage { --pl: 53.75; --pw: 34.92; --pc: 71.2%; width: min(60vw, 270px); aspect-ratio: 1200 / 1386; }
   .opening-text { margin-top: 28px; }
 }
 @media (prefers-reduced-motion: reduce) {
