@@ -553,3 +553,92 @@ main [id] { scroll-margin-top: 64px; }
 .case-cover .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 24px; }
 @media (max-width: 1024px) { .case-cover .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .case-cover .facts { grid-template-columns: 1fr; row-gap: 0; } }
+
+
+/* ================= Design system (11/12/2026) =================
+   Escolhas dela: 1B globo no idioma, 2C botões com volume + gradiente leve,
+   amarelo da pera com um toque de verde limão, 3B cards que sobem, 4C ícones em bolinha,
+   5B ícones no rodapé sem quebrar, 6 setas nos links. Ícones estilo Lucide (traço arredondado). */
+:root {
+  --grad-green: linear-gradient(180deg, #0B7A3B 0%, #025023 100%);
+  --grad-green-hover: linear-gradient(180deg, #0E8A44 0%, #03602A 100%);
+  --grad-pear: linear-gradient(160deg, #E3F28A 0%, #FFD54F 42%, #F4B70B 100%);
+  --shadow-green: inset 0 1px 0 rgba(255,255,255,.28), 0 1px 2px rgba(2,80,35,.30), 0 6px 14px rgba(2,80,35,.22);
+  --shadow-green-hover: inset 0 1px 0 rgba(255,255,255,.28), 0 2px 4px rgba(2,80,35,.30), 0 12px 24px rgba(2,80,35,.26);
+}
+.ico { display: inline-block; width: 1.1em; height: 1.1em; flex-shrink: 0; background-color: currentColor; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; vertical-align: -0.18em; transition: transform .18s ease; }
+.ico-globe { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E"); }
+.ico-mail { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='4' width='20' height='16' rx='2'/%3E%3Cpath d='m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7'/%3E%3C/svg%3E"); }
+.ico-linkedin { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z'/%3E%3Crect x='2' y='9' width='4' height='12'/%3E%3Ccircle cx='4' cy='4' r='2'/%3E%3C/svg%3E"); }
+.ico-behance { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 6h5.5a3 3 0 0 1 0 6H2z'/%3E%3Cpath d='M2 12h6a3 3 0 0 1 0 6H2z'/%3E%3Cpath d='M14 13.5h8a4 4 0 1 0-1.2 3'/%3E%3Cpath d='M15 7h5'/%3E%3C/svg%3E"); }
+.ico-download { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/%3E%3Cpath d='m7 10 5 5 5-5'/%3E%3Cpath d='M12 15V3'/%3E%3C/svg%3E"); }
+.ico-user { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2'/%3E%3Ccircle cx='12' cy='7' r='4'/%3E%3C/svg%3E"); }
+.ico-users { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/%3E%3Ccircle cx='9' cy='7' r='4'/%3E%3Cpath d='M22 21v-2a4 4 0 0 0-3-3.87'/%3E%3Cpath d='M16 3.13a4 4 0 0 1 0 7.75'/%3E%3C/svg%3E"); }
+.ico-clock { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 6v6l4 2'/%3E%3C/svg%3E"); }
+.ico-tool { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z'/%3E%3C/svg%3E"); }
+.ico-phone { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='2' width='14' height='20' rx='2'/%3E%3Cpath d='M12 18h.01'/%3E%3C/svg%3E"); }
+.ico-flask { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 3h6'/%3E%3Cpath d='M10 3v6.5L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9.5V3'/%3E%3Cpath d='M7 15h10'/%3E%3C/svg%3E"); }
+.ico-status { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 12h-4l-3 9L9 3l-3 9H2'/%3E%3C/svg%3E"); }
+.ico-briefcase { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16'/%3E%3Crect x='2' y='6' width='20' height='14' rx='2'/%3E%3C/svg%3E"); }
+.ico-calendar { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2'/%3E%3Cpath d='M16 2v4'/%3E%3Cpath d='M8 2v4'/%3E%3Cpath d='M3 10h18'/%3E%3C/svg%3E"); }
+.ico-tag { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z'/%3E%3Ccircle cx='7.5' cy='7.5' r='1'/%3E%3C/svg%3E"); }
+.ico-palette { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='13.5' cy='6.5' r='1'/%3E%3Ccircle cx='17.5' cy='10.5' r='1'/%3E%3Ccircle cx='8.5' cy='7.5' r='1'/%3E%3Ccircle cx='6.5' cy='12.5' r='1'/%3E%3Cpath d='M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.13a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.56-2.5 5.56-5.55C21.96 6.01 17.46 2 12 2z'/%3E%3C/svg%3E"); }
+.ico-book { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20'/%3E%3C/svg%3E"); }
+.ico-bulb { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5'/%3E%3Cpath d='M9 18h6'/%3E%3Cpath d='M10 22h4'/%3E%3C/svg%3E"); }
+.ico-folder { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z'/%3E%3C/svg%3E"); }
+.ico-building { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='2' width='16' height='20' rx='2'/%3E%3Cpath d='M9 22v-4h6v4'/%3E%3Cpath d='M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01'/%3E%3C/svg%3E"); }
+.ico-arrow { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E"); }
+.ico-back { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 12H5'/%3E%3Cpath d='m12 19-7-7 7-7'/%3E%3C/svg%3E"); }
+.ico-ext { --i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7h10v10'/%3E%3Cpath d='M7 17 17 7'/%3E%3C/svg%3E"); }
+
+/* 1B. Idioma: globo dentro da pílula */
+.lang { align-items: center; padding-left: 10px; }
+.lang > .ico { color: var(--brand); width: 16px; height: 16px; margin-right: 4px; }
+.lang button[aria-pressed="true"] { background: var(--grad-green); box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 2px 6px rgba(2,80,35,.25); }
+
+/* 2C. Botões com volume e gradiente leve (todos) */
+.btn, .see-work { background: var(--grad-green); color: #fff; border: 0; box-shadow: var(--shadow-green); transition: transform .18s ease, box-shadow .18s ease, background .18s ease; white-space: nowrap; }
+.btn:hover, .see-work:hover { background: var(--grad-green-hover); color: #fff; transform: translateY(-2px); box-shadow: var(--shadow-green-hover); }
+.btn-ghost { background: linear-gradient(180deg, #fff 0%, #F3F8F4 100%); color: var(--brand); border: 0; box-shadow: inset 0 0 0 1.5px var(--brand), 0 4px 10px rgba(2,80,35,.12); }
+.btn-ghost:hover { background: linear-gradient(180deg, #fff 0%, #E9F4EC 100%); color: var(--brand); box-shadow: inset 0 0 0 1.5px var(--brand), 0 10px 20px rgba(2,80,35,.16); }
+.btn .ico-ext, .see-work .ico { width: 18px; height: 18px; }
+.btn:hover .ico-ext { transform: translate(2px, -2px); }
+.btn:hover .ico-back { transform: translateX(-3px); }
+.see-work:hover { color: #fff; }
+.filters button { transition: transform .18s ease, box-shadow .18s ease; }
+.filters button[aria-pressed="true"] { background: var(--grad-green); border-color: transparent; box-shadow: var(--shadow-green); }
+.filters button:not([aria-pressed="true"]):hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(2,80,35,.12); }
+
+/* 3B. Cards que sobem com sombra verde e "Ver projeto →" */
+.card .thumb { transition: transform .22s ease, box-shadow .22s ease; box-shadow: 0 1px 2px rgba(2,80,35,.06), 0 8px 20px rgba(2,80,35,.08); }
+a.card:hover .thumb { transform: translateY(-4px); box-shadow: 0 4px 8px rgba(2,80,35,.08), 0 20px 40px rgba(2,80,35,.16); }
+a.card:hover h3 { color: var(--brand); text-decoration: none; }
+.card .go { order: 4; margin-top: 12px; display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--brand); }
+.card .go .ico { width: 16px; height: 16px; }
+a.card:hover .go .ico { transform: translateX(4px); }
+.featured .more .ico { width: 18px; height: 18px; margin-left: 4px; vertical-align: -0.2em; }
+.featured a:hover .more .ico { transform: translateX(4px); }
+
+/* 4C. Resumo do case: ícone em bolinha verde clara */
+.facts dt { display: flex; align-items: center; gap: 10px; }
+.facts dt .fi { width: 28px; height: 28px; border-radius: 50%; background: var(--brand-soft); color: var(--brand); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.facts dt .fi .ico { width: 15px; height: 15px; vertical-align: 0; }
+
+/* 5B. Rodapé: ícones nos contatos, e-mail em amarelo da pera com verde limão, sem quebrar */
+.contact-links a { gap: 8px; transition: transform .18s ease, border-color .18s ease; }
+.contact-links a .ico { width: 17px; height: 17px; }
+.contact-links a .ico-ext { width: 14px; height: 14px; margin-left: -2px; opacity: .8; }
+.contact-links a.primary { background: var(--grad-pear); border-color: transparent; color: var(--brand-dark); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 6px 14px rgba(0,0,0,.25); }
+.contact-links a:hover { transform: translateY(-2px); }
+@media (min-width: 900px) { .contact-links { flex-wrap: nowrap; } }
+
+/* 6. Links com seta: voltar e "Todos os trabalhos" */
+.back { gap: 6px; }
+.back .ico { width: 17px; height: 17px; }
+.back:hover { color: var(--brand); }
+.back:hover .ico { transform: translateX(-3px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .btn, .see-work, .filters button, .card .thumb, .contact-links a, .ico { transition: none; }
+  .btn:hover, .see-work:hover, a.card:hover .thumb, .contact-links a:hover, .filters button:hover { transform: none; }
+}
