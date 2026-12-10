@@ -436,10 +436,10 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .home-opening.scrolled .site-header .brand { opacity: 1; visibility: visible; }
 .home-opening .site-header { position: sticky; top: 0; z-index: 20; }
 .opening { min-height: calc(100svh - 85px); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px var(--pad, 24px) 56px; background: #fff; overflow: hidden; }
-.stage { position: relative; width: min(735px, 68vw); aspect-ratio: 2410 / 840; perspective: 1400px; }
+.stage { --pl: 26.75; --pw: 18.18; --pc: 35.85%; position: relative; width: min(735px, 68vw); aspect-ratio: 2400 / 1000; perspective: 1400px; }
 .layer { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; user-select: none; }
-.pear { position: absolute; left: 26%; top: 0; width: 22.5%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; transform-style: preserve-3d; -webkit-tap-highlight-color: transparent; }
-.pear .layer { left: -115.56%; width: 444.4%; max-width: none; }
+.pear { position: absolute; left: calc(var(--pl) * 1%); top: 0; width: calc(var(--pw) * 1%); height: 100%; padding: 0; border: 0; background: none; cursor: pointer; transform-style: preserve-3d; -webkit-tap-highlight-color: transparent; }
+.pear .layer { left: calc(var(--pl) / var(--pw) * -100%); width: calc(100 / var(--pw) * 100%); max-width: none; }
 .pear:focus-visible { outline: 3px solid #025023; outline-offset: 6px; border-radius: 40%; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 /* animações de entrada */
@@ -448,8 +448,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .l-nome { animation: fadeUp .8s 1.2s ease-out both; }
 .pear.landed { animation: none; }
 .pear.swing { animation: swing 1.6s ease-in-out; }
-.l-pera, .l-cortada { backface-visibility: hidden; transition: transform .7s cubic-bezier(.5,0,.3,1); transform-origin: 37.2% 50%; }
-.pear .l-pera, .pear .l-cortada { transform-origin: 37.2% 50%; }
+.l-pera, .l-cortada { backface-visibility: hidden; transition: transform .7s cubic-bezier(.5,0,.3,1); transform-origin: var(--pc) 50%; }
 .l-cortada { transform: rotateY(-180deg); }
 .pear[aria-pressed="true"] .l-pera { transform: rotateY(180deg); }
 .pear[aria-pressed="true"] .l-cortada { transform: rotateY(0deg); }
@@ -465,7 +464,8 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .featured { margin-top: 64px; }
 @media (max-width: 760px) {
   .opening { min-height: calc(100svh - 69px); padding-top: 24px; }
-  .stage { width: 80vw; }
+  /* celular: marca vertical, nome embaixo */
+  .stage { --pl: 53.75; --pw: 34.92; --pc: 71.2%; width: min(72vw, 330px); aspect-ratio: 1200 / 1386; }
   .opening-text { margin-top: 28px; }
 }
 @media (prefers-reduced-motion: reduce) {
