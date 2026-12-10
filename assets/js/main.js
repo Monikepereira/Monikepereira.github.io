@@ -70,3 +70,41 @@
     });
   });
 })();
+
+// Rodapé: clicar no e-mail copia o endereço (em vez de abrir o app de e-mail). 11/12/2026
+(function(){
+  function copiaAntiga(texto){
+    var t = document.createElement('textarea'); t.value = texto; t.setAttribute('readonly', '');
+    t.style.position = 'fixed'; t.style.top = '0'; t.style.opacity = '0'; document.body.appendChild(t); t.select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch(e) {}
+    document.body.removeChild(t); return ok;
+  }
+  function copiar(texto){
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(texto).catch(function(){ if (!copiaAntiga(texto)) throw new Error('x'); });
+    }
+    return copiaAntiga(texto) ? Promise.resolve() : Promise.reject();
+  }
+  document.querySelectorAll('.copy-email').forEach(function(a){
+    var aviso = a.querySelector('.copied'), timer;
+    function mostra(msg, ok){
+      aviso.textContent = msg; a.classList.add('is-copied'); a.classList.toggle('copy-ok', ok);
+      clearTimeout(timer);
+      timer = setTimeout(function(){ a.classList.remove('is-copied', 'copy-ok'); aviso.textContent = ''; }, ok ? 2200 : 4000);
+    }
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var pt = document.documentElement.classList.contains('pt');
+      copiar(a.getAttribute('data-copy')).then(function(){
+        mostra(pt ? 'E-mail copiado!' : 'E-mail copied!', true);
+      }, function(){
+        // não deu para copiar: deixa o e-mail selecionado para copiar pelo teclado
+        var r = document.createRange(), n = a.childNodes;
+        for (var k = 0; k < n.length; k++) if (n[k].nodeType === 3 && n[k].nodeValue.indexOf('@') > -1) { r.selectNodeContents(n[k]); break; }
+        var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+        var mac = /Mac|iPhone|iPad/.test(navigator.platform);
+        mostra((pt ? 'Selecionado. Copie com ' : 'Selected. Copy with ') + (mac ? '⌘C' : 'Ctrl+C'), false);
+      });
+    });
+  });
+})();
