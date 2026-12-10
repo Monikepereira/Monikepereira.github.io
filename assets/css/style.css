@@ -170,7 +170,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
 .shot-caption strong, .shots strong { font-size: 18px; font-weight: 700; }
 .shot-caption span { font-size: 16px; color: var(--muted); }
 .shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 24px; }
-.shots img { width: 100%; aspect-ratio: 390 / 844; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid var(--line); }
+.shots img { width: 100%; aspect-ratio: 393 / 659; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid var(--line); }
 .shots figcaption { display: flex; flex-direction: column; gap: 6px; }
 .shots figcaption span { font-size: 15px; color: var(--muted); }
 
