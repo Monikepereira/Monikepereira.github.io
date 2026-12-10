@@ -504,3 +504,22 @@ a.card:hover h3 { color: var(--brand); text-decoration-color: var(--pear); }
   .main-nav .sub-nav a:hover { color: var(--brand); }
 }
 .home-opening #work { scroll-margin-top: 88px; }
+
+/* Teste com usuária (case Our Tree, 10/12) */
+.test-quote { margin: 0; max-width: 760px; border-left: 3px solid #F4B70B; padding: 4px 0 4px 18px; font-size: 19px; line-height: 1.5; font-style: italic; color: var(--ink-2); text-wrap: pretty; }
+.test-note { font-size: 14px; color: var(--muted); text-wrap: pretty; }
+.tests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.test-card { border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+.test-card .num { font-size: 13px; font-weight: 600; color: var(--muted); }
+.test-card h3 { font-size: 19px; line-height: 1.3; font-weight: 700; }
+.test-card p { font-size: 15px; color: var(--muted); text-wrap: pretty; }
+.test-card .ba { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 10px; align-items: start; }
+.test-card figure { margin: 0; display: flex; flex-direction: column-reverse; gap: 8px; }
+.test-card img { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.test-card figcaption { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.test-card figure + figure figcaption { color: #025023; }
+@media (max-width: 760px) {
+  .tests { grid-template-columns: 1fr; gap: 16px; }
+  .test-card { padding: 18px; }
+  .test-quote { font-size: 17px; }
+}
