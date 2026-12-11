@@ -5,8 +5,31 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Monike Pereira · Portfolio</title>
-<!-- Link para empresas (11/12): liga o modo com todos os projetos e abre a Home -->
-<script>try{localStorage.setItem('mp-all','1')}catch(e){}location.replace('../');</script>
+<!--
+  Link para empresas (11/12/2026): liga o modo com todos os projetos e mostra a
+  Home aqui mesmo, sem trocar o endereço (a palavra "portfolio" fica visível).
+  Não é uma cópia: a página busca a Home de verdade (../index.html) e acerta os
+  caminhos dos arquivos. Links "index.html" ficam aqui dentro (./); o resto
+  aponta para a pasta de cima (../).
+-->
+<script>
+try { localStorage.setItem('mp-all', '1'); } catch (e) {}
+(function () {
+  function fix(u) {
+    if (/^(https?:|mailto:|tel:|data:|#|\/)/.test(u)) return u;
+    if (u === 'index.html') return './';
+    if (u.indexOf('index.html') === 0) return './' + u.slice(10);
+    return '../' + u;
+  }
+  fetch('../index.html', { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw 0; return r.text(); })
+    .then(function (h) {
+      h = h.replace(/(\s(?:src|href|srcset|poster|data-href)=")([^"]*)"/g, function (m, a, u) { return a + fix(u) + '"'; });
+      document.open(); document.write(h); document.close();
+    })
+    .catch(function () { location.replace('../'); });
+})();
+</script>
 </head>
-<body><p><a href="../">Monike Pereira · Portfolio</a></p></body>
+<body></body>
 </html>
