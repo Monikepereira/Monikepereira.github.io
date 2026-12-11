@@ -108,3 +108,33 @@
     });
   });
 })();
+
+// Capa em carrossel (11/12): o do meio em destaque; clique/toque ou dedo troca; gira sozinho a cada 3 s até a pessoa mexer; sem fim.
+(function(){
+  document.querySelectorAll('[data-carousel]').forEach(function(car){
+    var items = [].slice.call(car.querySelectorAll('.car-item')), dots = [].slice.call(car.querySelectorAll('.car-dot'));
+    var n = items.length, cur = 0, timer = null, parado = false, visivel = true;
+    function pos(i){ var d = ((i - cur) % n + n) % n; if (d > n / 2) d -= n; return Math.max(-3, Math.min(3, d)); }
+    function render(){
+      items.forEach(function(it, i){ var p = pos(i); it.setAttribute('data-pos', p); it.setAttribute('aria-hidden', p === 0 ? 'false' : 'true'); });
+      dots.forEach(function(d, i){ if (i === cur) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
+    }
+    function vai(i){ cur = ((i % n) + n) % n; render(); }
+    function para(){ parado = true; clearInterval(timer); }
+    var reduz = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduz) timer = setInterval(function(){ if (!parado && visivel && !document.hidden) vai(cur + 1); }, 3000);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ visivel = es[0].isIntersecting; }).observe(car);
+    // clique/toque: num celular do lado vai até ele; no do meio passa para o próximo
+    var x0 = null, y0 = 0, arrastou = false;
+    car.addEventListener('pointerdown', function(e){ x0 = e.clientX; y0 = e.clientY; arrastou = false; });
+    car.addEventListener('pointerup', function(e){
+      if (x0 === null) return;
+      var dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { arrastou = true; para(); vai(cur + (dx < 0 ? 1 : -1)); }
+    });
+    items.forEach(function(it, i){ it.addEventListener('click', function(){ if (arrastou) return; para(); var p = pos(i); vai(p === 0 ? cur + 1 : cur + p); }); });
+    dots.forEach(function(d, i){ d.addEventListener('click', function(){ para(); vai(i); }); });
+    car.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight') { para(); vai(cur + 1); } if (e.key === 'ArrowLeft') { para(); vai(cur - 1); } });
+    render();
+  });
+})();

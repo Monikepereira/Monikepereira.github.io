@@ -666,3 +666,32 @@ a.card:hover .go .ico { transform: translateX(4px); }
 .case-nav a:hover { color: var(--brand); border-bottom-color: rgba(2,80,35,.35); }
 .case-nav a.active { color: var(--brand); border-bottom-color: var(--brand); font-weight: 700; }
 @media (max-width: 760px) { .case-nav a { padding: 13px 0 10px; } }
+
+/* Capa em carrossel (11/12, flyers da escola de circo): meio em destaque, dois de cada lado, gira sem fim */
+.carousel { position: relative; background: #fff; border-radius: 16px; overflow: hidden; padding: 24px 0 20px; outline: none; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.carousel:focus-visible { box-shadow: 0 0 0 3px var(--brand); }
+.car-stage { position: relative; height: clamp(380px, 44vw, 620px); }
+.car-item { position: absolute; top: 0; left: 50%; height: 100%; margin: 0; cursor: pointer; transform: translateX(-50%) scale(.5); opacity: 0; transition: transform .55s cubic-bezier(.3,.7,.2,1), opacity .55s ease; z-index: 1; }
+.car-item img { height: 100%; width: auto; max-width: none; display: block; pointer-events: none; -webkit-user-drag: none; }
+.car-item[data-pos="0"] { transform: translateX(-50%) scale(1); opacity: 1; z-index: 5; }
+.car-item[data-pos="1"] { transform: translateX(calc(-50% + 108%)) scale(.8); opacity: .8; z-index: 4; }
+.car-item[data-pos="-1"] { transform: translateX(calc(-50% - 108%)) scale(.8); opacity: .8; z-index: 4; }
+.car-item[data-pos="2"] { transform: translateX(calc(-50% + 192%)) scale(.64); opacity: .45; z-index: 3; }
+.car-item[data-pos="-2"] { transform: translateX(calc(-50% - 192%)) scale(.64); opacity: .45; z-index: 3; }
+.car-item[data-pos="3"], .car-item[data-pos="-3"] { pointer-events: none; }
+.car-item[data-pos="3"] { transform: translateX(calc(-50% + 260%)) scale(.5); opacity: 0; }
+.car-item[data-pos="-3"] { transform: translateX(calc(-50% - 260%)) scale(.5); opacity: 0; }
+.car-dots { display: flex; justify-content: center; gap: 4px; margin-top: 18px; }
+.car-dot { width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.car-dot::before { content: ""; width: 8px; height: 8px; border-radius: 999px; background: var(--line-2); transition: width .3s ease, background .3s ease; }
+.car-dot[aria-current="true"]::before { width: 22px; background: var(--brand); }
+.car-dot[aria-current="true"] { width: 36px; }
+@media (max-width: 760px) {
+  .carousel { padding: 16px 0 12px; border-radius: 12px; }
+  .car-stage { height: clamp(320px, 100vw, 440px); }
+  .car-item[data-pos="1"] { transform: translateX(calc(-50% + 78%)) scale(.8); }
+  .car-item[data-pos="-1"] { transform: translateX(calc(-50% - 78%)) scale(.8); }
+  .car-item[data-pos="2"] { transform: translateX(calc(-50% + 140%)) scale(.64); }
+  .car-item[data-pos="-2"] { transform: translateX(calc(-50% - 140%)) scale(.64); }
+}
+@media (prefers-reduced-motion: reduce) { .car-item { transition: none; } }
