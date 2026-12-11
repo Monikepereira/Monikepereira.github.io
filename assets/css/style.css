@@ -711,3 +711,8 @@ a.card:hover .go .ico { transform: translateX(4px); }
   .brand-full { display: none !important; }
   .brand-mark { display: block !important; height: 40px !important; width: auto !important; }
 }
+
+/* Site público x link /portfolio (11/12): projetos privados só aparecem com html.show-all */
+html:not(.show-all) .priv,
+html:not(.show-all) [data-filter="ai"], html:not(.show-all) [data-filter="apparel"],
+html:not(.show-all) [data-go-filter="ai"], html:not(.show-all) [data-go-filter="apparel"] { display: none !important; }
