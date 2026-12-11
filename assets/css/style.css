@@ -695,3 +695,19 @@ a.card:hover .go .ico { transform: translateX(4px); }
   .car-item[data-pos="-2"] { transform: translateX(calc(-50% - 140%)) scale(.64); }
 }
 @media (prefers-reduced-motion: reduce) { .car-item { transition: none; } }
+
+/* Logos lado a lado do mesmo tamanho, menores, com legenda (11/12, La Doce's) */
+.gallery.logos { max-width: 72%; margin-left: auto; margin-right: auto; column-gap: 32px; }
+.gallery.logos figure { display: flex; flex-direction: column; gap: 12px; }
+.gallery.logos img { aspect-ratio: 1 / 1; object-fit: contain; background: #fff; border-radius: 0; }
+.gallery.logos figcaption { font-size: 14px; font-weight: 600; color: var(--muted); text-align: center; line-height: 1.35; }
+@media (max-width: 760px) {
+  .gallery.logos { max-width: 100%; column-gap: 10px; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .gallery.logos figcaption { font-size: 12px; }
+}
+
+/* Topo no celular: só Mo + pera, sem o nome (11/12, o nome ficava pequeno demais) */
+@media (max-width: 760px) {
+  .brand-full { display: none !important; }
+  .brand-mark { display: block !important; height: 40px !important; width: auto !important; }
+}
