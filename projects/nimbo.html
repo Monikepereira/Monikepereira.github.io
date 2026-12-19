@@ -14,7 +14,7 @@
 <link rel="icon" href="../favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/brand/favicon-32.png?v=3">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="../assets/css/style.css?v=202612181200">
+<link rel="stylesheet" href="../assets/css/style.css?v=202612191200">
 <!-- Contador de visitas GoatCounter (11/12/2026) -->
 <script>/* Endereço secreto ?eu: não conta as visitas da Monike neste aparelho */if(/[?&]eu(=|&|$)/.test(location.search))localStorage.setItem("skipgc","t")</script>
 <script data-goatcounter="https://monikepereira.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -63,9 +63,9 @@
       <span class="chip">UX &amp; Apps · 2026</span>
       <h1>Nimbo: flight booking app</h1>
       <p>I started with a UX course project and ended with a real app,&nbsp;live.</p>
-      <div class="nb-links"><a class="btn" href="https://monikepereira.github.io/nimbo/" target="_blank" rel="noopener">Open the live app<span class="ico ico-ext" aria-hidden="true"></span></a><a class="btn btn-ghost" href="https://github.com/Monikepereira/nimbo" target="_blank" rel="noopener">See the code<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+      <div class="nb-links"><a class="btn" href="https://monikepereira.github.io/nimbo/" target="_blank" rel="noopener">Open the live app<span class="ico ico-ext" aria-hidden="true"></span></a></div>
     </div>
-    <div class="nb-cover"><img src="../assets/img/nimbo/capa-celular-computador.webp?v=1" width="2000" height="1154" alt="Nimbo on the computer and on the phone, on the flight search screen"></div>
+    <div class="nb-cover"><img src="../assets/img/nimbo/capa-celular-computador.webp?v=2" width="2000" height="1154" alt="Nimbo on the computer and on the phone, on the flight search screen"></div>
     <dl class="facts">
       <div><dt><span class="fi"><span class="ico ico-user" aria-hidden="true"></span></span>Role</dt><dd>Research, UX and UI, and building the app with Claude as a&nbsp;tool</dd></div>
       <div><dt><span class="fi"><span class="ico ico-status" aria-hidden="true"></span></span>Status</dt><dd>UX course in progress (July 2026 to February 2027). App live since December&nbsp;2026</dd></div>
@@ -89,12 +89,15 @@
 
   <section id="research" class="wrap section en" lang="en" aria-labelledby="r-t">
     <div class="section-head">
-      <p id="r-t" class="eyebrow">Research · Course, projects 1 to 4</p>
+      <p id="r-t" class="eyebrow">Research</p>
       <h2>Before designing, I watched people book on real&nbsp;sites.</h2>
       <p class="body-lg">The brief: rethink flight booking on the phone. 3 people booked a trip on 4 real airline sites. I grouped what I saw into 9 themes and drew the&nbsp;journey.</p>
     </div>
-    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/pesquisa-1-afinidade.webp?v=1" width="2000" height="1755" loading="lazy" alt="Affinity diagram with sticky notes in 9 groups"><figcaption>Affinity diagram: what I saw, in 9&nbsp;themes</figcaption></figure>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/pesquisa-2-jornada.webp?v=1" width="2000" height="743" loading="lazy" alt="Journey map of booking a flight in 9 steps"><figcaption>Journey map, from search to&nbsp;payment</figcaption></figure>
+    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/pesquisa-1-afinidade.webp?v=2" width="2000" height="1755" loading="lazy" alt="Affinity diagram with sticky notes in 9 groups"><figcaption>Affinity diagram: what I saw, in 9&nbsp;themes</figcaption></figure>
+    <div class="nb-group">
+    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/pesquisa-2-jornada.webp?v=2" width="2000" height="1245" loading="lazy" alt="Journey map of booking a flight in 9 steps"><figcaption>Journey map, the first 5 of 9&nbsp;steps</figcaption></figure>
+    <div class="nb-links nb-under"><a class="btn btn-ghost" href="https://miro.com/app/board/uXjVHyeTw18=/" target="_blank" rel="noopener">See the full research in Miro<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    </div>
     <div class="insights">
       <h3 class="steps-title">What I found, and what it&nbsp;became</h3>
       <ul>
@@ -105,63 +108,67 @@
         <li><span class="found">A login wall before&nbsp;paying</span><span class="arrow" aria-hidden="true">→</span><span class="became">Book without an&nbsp;account</span></li>
       </ul>
     </div>
-    <div class="nb-links"><a class="btn btn-ghost" href="https://miro.com/app/board/uXjVHyeTw18=/" target="_blank" rel="noopener">See the full research in Miro<span class="ico ico-ext" aria-hidden="true"></span></a></div>
   </section>
 
   <section id="design" class="wrap section en" lang="en" aria-labelledby="d-t">
     <div class="section-head">
-      <p id="d-t" class="eyebrow">Design · Course, projects 5, 6, 8 and 9</p>
+      <p id="d-t" class="eyebrow">Design</p>
       <h2>From a user flow to 44&nbsp;screens.</h2>
       <p class="body-lg">I mapped the flow, sketched on paper and built the prototype in Figma: 44 screens in 7 stages. I closed with 131 notes for the&nbsp;developers.</p>
     </div>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/design-1-fluxo.webp?v=1" width="2000" height="1412" loading="lazy" alt="User flow of the booking, from search to confirmation"><figcaption>User flow in&nbsp;FigJam</figcaption></figure>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/design-2-esboco-figma.webp?v=1" width="2000" height="1096" loading="lazy" alt="Paper sketch of the fare screen next to the same screen in Figma"><figcaption>The fare screen: my sketch and the Figma&nbsp;prototype</figcaption></figure>
-    <div class="nb-links"><a class="btn btn-ghost" href="https://www.figma.com/board/SkxlWSMMVuVnQyY7GTjhWt/" target="_blank" rel="noopener">See the flow in FigJam<span class="ico ico-ext" aria-hidden="true"></span></a><a class="btn btn-ghost" href="https://www.figma.com/design/4n5fjMSzTu2PZ9U4Eta0h5/" target="_blank" rel="noopener">See the prototype in Figma<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    <div class="nb-group">
+    <figure class="nb-fig"><img src="../assets/img/nimbo/design-1-fluxo.webp?v=2" width="2000" height="1412" loading="lazy" alt="User flow of the booking, from search to confirmation"><figcaption>User flow in&nbsp;FigJam</figcaption></figure>
+    <div class="nb-links nb-under"><a class="btn btn-ghost" href="https://www.figma.com/board/SkxlWSMMVuVnQyY7GTjhWt/" target="_blank" rel="noopener">See the flow in FigJam<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    </div>
+    <div class="nb-group">
+    <figure class="nb-fig"><img src="../assets/img/nimbo/design-2-esboco-figma.webp?v=2" width="2000" height="1096" loading="lazy" alt="Paper sketch of the fare screen next to the same screen in Figma"><figcaption>The fare screen: my sketch and the Figma&nbsp;prototype</figcaption></figure>
+    <div class="nb-links nb-under"><a class="btn btn-ghost" href="https://www.figma.com/design/4n5fjMSzTu2PZ9U4Eta0h5/" target="_blank" rel="noopener">See the prototype in Figma<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    </div>
   </section>
 
   <section id="testing" class="wrap section en" lang="en" aria-labelledby="t-t">
     <div class="section-head">
-      <p id="t-t" class="eyebrow">Testing · Course, projects 7 and 8</p>
+      <p id="t-t" class="eyebrow">Testing</p>
       <h2>“Easier than the average, very&nbsp;quick.”</h2>
       <p class="body-lg">I tested the prototype with Shane: Dublin to London, return, for 2 adults. After the test, the whole flight card became tappable to open the&nbsp;details.</p>
     </div>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/teste-1-prototipo.webp?v=1" width="2000" height="1052" loading="lazy" alt="Four prototype screens: search, flight list, fares and review"><figcaption>Prototype screens used in the&nbsp;test</figcaption></figure>
-    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/teste-2-iteracao.webp?v=1" width="2000" height="1561" loading="lazy" alt="Flight list, design note and the flight details screen"><figcaption>Iteration: the whole flight card opens the&nbsp;details</figcaption></figure>
+    <figure class="nb-fig"><img src="../assets/img/nimbo/teste-1-prototipo.webp?v=2" width="2000" height="1052" loading="lazy" alt="Four prototype screens: search, flight list, fares and review"><figcaption>Prototype screens used in the&nbsp;test</figcaption></figure>
+    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/teste-2-iteracao.webp?v=2" width="2000" height="1561" loading="lazy" alt="Flight list, design note and the flight details screen"><figcaption>Iteration: the whole flight card opens the&nbsp;details</figcaption></figure>
     <p class="test-note">The course prototype shows real airlines. In the real app, they became fictional&nbsp;ones.</p>
   </section>
 
   <section id="beyond" class="wrap section en" lang="en" aria-labelledby="b-t">
     <div class="section-head">
-      <p id="b-t" class="eyebrow">Beyond the course · On my own, after project 9</p>
+      <p id="b-t" class="eyebrow">Beyond the course</p>
       <h2>The course ends with the prototype. I wanted to see it&nbsp;working.</h2>
       <p class="body-lg">Using Claude as a tool, I turned the 7 Figma stages into a real app. I created the Nimbo brand and a design system with AAA contrast text, and noted every change from Figma with the&nbsp;reason.</p>
     </div>
-    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/app-1-figma-x-app.webp?v=1" width="2000" height="1729" loading="lazy" alt="Calendar in the Figma prototype next to the calendar in the Nimbo app"><figcaption>The calendar: grey in Figma, prices by colour in the&nbsp;app</figcaption></figure>
+    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/app-1-figma-x-app.webp?v=2" width="2000" height="1729" loading="lazy" alt="Calendar in the Figma prototype next to the calendar in the Nimbo app"><figcaption>The calendar: grey in Figma, prices by colour in the&nbsp;app</figcaption></figure>
     <div class="nb-part">
       <h3 class="steps-title">Highlight: Nimbo Assistant</h3>
-      <p class="body">The AI idea from the brief became real. Three paths, so nobody needs to know what to ask. The AI only talks about flights that exist in the app, and if it fails, the app keeps&nbsp;working.</p>
+      <p class="body">AI helps people decide. It suggests destinations for the trip they have in mind, finds the best days for their budget and compares flights by price, time and stops. Three paths, so nobody needs to know what to&nbsp;ask.</p>
     </div>
     <div class="nb-shots nb-3">
-      <figure><img src="../assets/img/nimbo/app-2-assistente-caminhos.webp?v=1" width="760" height="1226" loading="lazy" alt="Nimbo Assistant with three options"><figcaption><strong>Three paths</strong><span>Inspire me, I know where I’m going, compare my&nbsp;flights</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-3-assistente-inspire.webp?v=1" width="760" height="1226" loading="lazy" alt="Assistant suggesting Palma de Mallorca with a 3-day plan"><figcaption><strong>Inspire me</strong><span>Destinations and a short 3‑day&nbsp;plan</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-4-assistente-comparar.webp?v=1" width="760" height="1226" loading="lazy" alt="Assistant comparing 12 flights"><figcaption><strong>Compare my flights</strong><span>Cheapest, fastest and best&nbsp;balance</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-2-assistente-caminhos.webp?v=2" width="760" height="1226" loading="lazy" alt="Nimbo Assistant with three options"><figcaption><strong>Three paths</strong><span>Inspire me, I know where I’m going, compare my&nbsp;flights</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-3-assistente-inspire.webp?v=2" width="760" height="1226" loading="lazy" alt="Assistant suggesting Palma de Mallorca with a 3-day plan"><figcaption><strong>Inspire me</strong><span>Destinations and a short 3‑day&nbsp;plan</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-4-assistente-comparar.webp?v=2" width="760" height="1226" loading="lazy" alt="Assistant comparing 12 flights"><figcaption><strong>Compare my flights</strong><span>Cheapest, fastest and best&nbsp;balance</span></figcaption></figure>
     </div>
     <div class="nb-part">
       <h3 class="steps-title">On the phone</h3>
       <p class="body">The whole booking, the way the tests asked&nbsp;for.</p>
     </div>
     <div class="nb-shots nb-4">
-      <figure><img src="../assets/img/nimbo/app-5-celular-tarifa.webp?v=1" width="760" height="1226" loading="lazy" alt="Fare choice with bags listed"><figcaption><strong>Fares</strong><span>What each fare includes, up&nbsp;front</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-6-celular-voos.webp?v=1" width="760" height="1226" loading="lazy" alt="Flight list for Dublin to London"><figcaption><strong>Flights</strong><span>Prices for nearby days on&nbsp;top</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-7-celular-assentos.webp?v=1" width="760" height="1226" loading="lazy" alt="Seat map with prices"><figcaption><strong>Seats</strong><span>Price on every&nbsp;seat</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-8-celular-confirmada.webp?v=1" width="760" height="1226" loading="lazy" alt="Booking confirmed screen"><figcaption><strong>Confirmed</strong><span>Reference, calendar and next&nbsp;steps</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-5-celular-tarifa.webp?v=2" width="760" height="1226" loading="lazy" alt="Fare choice with bags listed"><figcaption><strong>Fares</strong><span>What each fare includes, up&nbsp;front</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-6-celular-voos.webp?v=2" width="760" height="1226" loading="lazy" alt="Flight list for Dublin to London"><figcaption><strong>Flights</strong><span>Prices for nearby days on&nbsp;top</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-7-celular-assentos.webp?v=2" width="760" height="1226" loading="lazy" alt="Seat map with prices"><figcaption><strong>Seats</strong><span>Price on every&nbsp;seat</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-8-celular-confirmada.webp?v=2" width="760" height="1226" loading="lazy" alt="Booking confirmed screen"><figcaption><strong>Confirmed</strong><span>Reference, calendar and next&nbsp;steps</span></figcaption></figure>
     </div>
     <div class="nb-part">
       <h3 class="steps-title">On the computer, what changes</h3>
       <p class="body">Figma only had the phone, so I designed the big screen directly in code: filters always visible, booking steps in the menu and the trip summary fixed on the&nbsp;side.</p>
     </div>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/app-9-celular-x-computador.webp?v=1" width="2000" height="970" loading="lazy" alt="Flight list on the phone and on the computer"><figcaption>Same screen on the phone and on the&nbsp;computer</figcaption></figure>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/app-10-computador-your-trip.webp?v=1" width="2000" height="1302" loading="lazy" alt="Fare screen on the computer with the trip summary"><figcaption>Fare screen with the “Your trip” summary on the&nbsp;side</figcaption></figure>
+    <figure class="nb-fig"><img src="../assets/img/nimbo/app-9-celular-x-computador.webp?v=2" width="2000" height="970" loading="lazy" alt="Flight list on the phone and on the computer"><figcaption>Same screen on the phone and on the&nbsp;computer</figcaption></figure>
+    <figure class="nb-fig"><img src="../assets/img/nimbo/app-10-computador-your-trip.webp?v=2" width="2000" height="1302" loading="lazy" alt="Fare screen on the computer with the trip summary"><figcaption>Fare screen with the “Your trip” summary on the&nbsp;side</figcaption></figure>
     <div class="nb-part">
       <h3 class="steps-title">Result</h3>
       <p class="body">Live and open to&nbsp;anyone.</p>
@@ -174,7 +181,7 @@
       </dl>
     </div>
     <p class="test-note">Accessible: 44 px touch targets, visible focus, works with the&nbsp;keyboard.</p>
-    <div class="nb-links"><a class="btn" href="https://monikepereira.github.io/nimbo/" target="_blank" rel="noopener">Open the live app<span class="ico ico-ext" aria-hidden="true"></span></a><a class="btn btn-ghost" href="https://github.com/Monikepereira/nimbo" target="_blank" rel="noopener">See the code<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    <div class="nb-links"><a class="btn" href="https://monikepereira.github.io/nimbo/" target="_blank" rel="noopener">Open the live app<span class="ico ico-ext" aria-hidden="true"></span></a></div>
   </section>
 
   <section id="learnings" class="wrap section en" lang="en" aria-labelledby="l-t">
@@ -185,7 +192,7 @@
     <div class="nb-learn">
       <div><span class="num">01</span><div><h3>Test real sites first</h3><p class="body">Watching people on real sites showed what really annoys&nbsp;them.</p></div></div>
       <div><span class="num">02</span><div><h3>A prototype hides things</h3><p class="body">The real app showed errors, limits and the big&nbsp;screen.</p></div></div>
-      <div><span class="num">03</span><div><h3>AI needs a plan B</h3><p class="body">The app can never stop because of&nbsp;it.</p></div></div>
+      <div><span class="num">03</span><div><h3>Test in a working app</h3><p class="body">A real app lets me test full flows, any screen size and new layouts, and change things in&nbsp;minutes.</p></div></div>
     </div>
   </section>
 
@@ -207,9 +214,9 @@
       <span class="chip">UX e Apps · 2026</span>
       <h1>Nimbo: app de reserva de voos</h1>
       <p>Comecei com um projeto do curso de UX e terminei com um app de verdade, no&nbsp;ar.</p>
-      <div class="nb-links"><a class="btn" href="https://monikepereira.github.io/nimbo/" target="_blank" rel="noopener">Abrir o app<span class="ico ico-ext" aria-hidden="true"></span></a><a class="btn btn-ghost" href="https://github.com/Monikepereira/nimbo" target="_blank" rel="noopener">Ver o código<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+      <div class="nb-links"><a class="btn" href="https://monikepereira.github.io/nimbo/" target="_blank" rel="noopener">Abrir o app<span class="ico ico-ext" aria-hidden="true"></span></a></div>
     </div>
-    <div class="nb-cover"><img src="../assets/img/nimbo/capa-celular-computador.webp?v=1" width="2000" height="1154" alt="Nimbo no computador e no celular, na tela de busca de voos"></div>
+    <div class="nb-cover"><img src="../assets/img/nimbo/capa-celular-computador.webp?v=2" width="2000" height="1154" alt="Nimbo no computador e no celular, na tela de busca de voos"></div>
     <dl class="facts">
       <div><dt><span class="fi"><span class="ico ico-user" aria-hidden="true"></span></span>Papel</dt><dd>Pesquisa, UX e UI, e construção do app usando o Claude como&nbsp;ferramenta</dd></div>
       <div><dt><span class="fi"><span class="ico ico-status" aria-hidden="true"></span></span>Status</dt><dd>Curso de UX em andamento (julho de 2026 a fevereiro de 2027). App no ar desde dezembro de&nbsp;2026</dd></div>
@@ -233,12 +240,15 @@
 
   <section id="research-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="r-t-pt">
     <div class="section-head">
-      <p id="r-t-pt" class="eyebrow">Pesquisa · Curso, projetos 1 a 4</p>
+      <p id="r-t-pt" class="eyebrow">Pesquisa</p>
       <h2>Antes de desenhar, vi pessoas reservando em sites&nbsp;reais.</h2>
       <p class="body-lg">O desafio: repensar a reserva de voos no celular. 3 pessoas reservaram uma viagem em 4 sites reais de companhias aéreas. Agrupei o que vi em 9 temas e desenhei a&nbsp;jornada.</p>
     </div>
-    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/pesquisa-1-afinidade.webp?v=1" width="2000" height="1755" loading="lazy" alt="Diagrama de afinidade com post-its em 9 grupos"><figcaption>Diagrama de afinidade: o que vi, em 9&nbsp;temas</figcaption></figure>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/pesquisa-2-jornada.webp?v=1" width="2000" height="743" loading="lazy" alt="Mapa da jornada de reservar um voo em 9 etapas"><figcaption>Mapa da jornada, da busca ao&nbsp;pagamento</figcaption></figure>
+    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/pesquisa-1-afinidade.webp?v=2" width="2000" height="1755" loading="lazy" alt="Diagrama de afinidade com post-its em 9 grupos"><figcaption>Diagrama de afinidade: o que vi, em 9&nbsp;temas</figcaption></figure>
+    <div class="nb-group">
+    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/pesquisa-2-jornada.webp?v=2" width="2000" height="1245" loading="lazy" alt="Mapa da jornada de reservar um voo em 9 etapas"><figcaption>Mapa da jornada, as 5 primeiras das 9&nbsp;etapas</figcaption></figure>
+    <div class="nb-links nb-under"><a class="btn btn-ghost" href="https://miro.com/app/board/uXjVHyeTw18=/" target="_blank" rel="noopener">Ver a pesquisa completa no Miro<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    </div>
     <div class="insights">
       <h3 class="steps-title">O que descobri, e no que&nbsp;virou</h3>
       <ul>
@@ -249,63 +259,67 @@
         <li><span class="found">Login obrigatório antes de&nbsp;pagar</span><span class="arrow" aria-hidden="true">→</span><span class="became">Reservar sem criar&nbsp;conta</span></li>
       </ul>
     </div>
-    <div class="nb-links"><a class="btn btn-ghost" href="https://miro.com/app/board/uXjVHyeTw18=/" target="_blank" rel="noopener">Ver a pesquisa completa no Miro<span class="ico ico-ext" aria-hidden="true"></span></a></div>
   </section>
 
   <section id="design-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="d-t-pt">
     <div class="section-head">
-      <p id="d-t-pt" class="eyebrow">Design · Curso, projetos 5, 6, 8 e 9</p>
+      <p id="d-t-pt" class="eyebrow">Design</p>
       <h2>Do fluxo de telas a 44&nbsp;telas.</h2>
       <p class="body-lg">Mapeei o fluxo, esbocei no papel e montei o protótipo no Figma: 44 telas em 7 etapas. Fechei com 131 anotações para quem vai&nbsp;programar.</p>
     </div>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/design-1-fluxo.webp?v=1" width="2000" height="1412" loading="lazy" alt="Fluxo da reserva, da busca à confirmação"><figcaption>Fluxo de telas no&nbsp;FigJam</figcaption></figure>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/design-2-esboco-figma.webp?v=1" width="2000" height="1096" loading="lazy" alt="Esboço em papel da tela de tarifas ao lado da mesma tela no Figma"><figcaption>A tela de tarifas: meu esboço e o protótipo no&nbsp;Figma</figcaption></figure>
-    <div class="nb-links"><a class="btn btn-ghost" href="https://www.figma.com/board/SkxlWSMMVuVnQyY7GTjhWt/" target="_blank" rel="noopener">Ver o fluxo no FigJam<span class="ico ico-ext" aria-hidden="true"></span></a><a class="btn btn-ghost" href="https://www.figma.com/design/4n5fjMSzTu2PZ9U4Eta0h5/" target="_blank" rel="noopener">Ver o protótipo no Figma<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    <div class="nb-group">
+    <figure class="nb-fig"><img src="../assets/img/nimbo/design-1-fluxo.webp?v=2" width="2000" height="1412" loading="lazy" alt="Fluxo da reserva, da busca à confirmação"><figcaption>Fluxo de telas no&nbsp;FigJam</figcaption></figure>
+    <div class="nb-links nb-under"><a class="btn btn-ghost" href="https://www.figma.com/board/SkxlWSMMVuVnQyY7GTjhWt/" target="_blank" rel="noopener">Ver o fluxo no FigJam<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    </div>
+    <div class="nb-group">
+    <figure class="nb-fig"><img src="../assets/img/nimbo/design-2-esboco-figma.webp?v=2" width="2000" height="1096" loading="lazy" alt="Esboço em papel da tela de tarifas ao lado da mesma tela no Figma"><figcaption>A tela de tarifas: meu esboço e o protótipo no&nbsp;Figma</figcaption></figure>
+    <div class="nb-links nb-under"><a class="btn btn-ghost" href="https://www.figma.com/design/4n5fjMSzTu2PZ9U4Eta0h5/" target="_blank" rel="noopener">Ver o protótipo no Figma<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    </div>
   </section>
 
   <section id="testing-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="t-t-pt">
     <div class="section-head">
-      <p id="t-t-pt" class="eyebrow">Teste · Curso, projetos 7 e 8</p>
+      <p id="t-t-pt" class="eyebrow">Teste</p>
       <h2>“Mais fácil que a média, muito&nbsp;rápido.”</h2>
       <p class="body-lg">Testei o protótipo com o Shane: Dublin para Londres, ida e volta, para 2 adultos. Depois do teste, o cartão do voo inteiro passou a abrir os&nbsp;detalhes.</p>
     </div>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/teste-1-prototipo.webp?v=1" width="2000" height="1052" loading="lazy" alt="Quatro telas do protótipo: busca, lista de voos, tarifas e revisão"><figcaption>Telas do protótipo usadas no&nbsp;teste</figcaption></figure>
-    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/teste-2-iteracao.webp?v=1" width="2000" height="1561" loading="lazy" alt="Lista de voos, anotação de design e a tela de detalhes do voo"><figcaption>Iteração: o cartão do voo inteiro abre os&nbsp;detalhes</figcaption></figure>
+    <figure class="nb-fig"><img src="../assets/img/nimbo/teste-1-prototipo.webp?v=2" width="2000" height="1052" loading="lazy" alt="Quatro telas do protótipo: busca, lista de voos, tarifas e revisão"><figcaption>Telas do protótipo usadas no&nbsp;teste</figcaption></figure>
+    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/teste-2-iteracao.webp?v=2" width="2000" height="1561" loading="lazy" alt="Lista de voos, anotação de design e a tela de detalhes do voo"><figcaption>Iteração: o cartão do voo inteiro abre os&nbsp;detalhes</figcaption></figure>
     <p class="test-note">No protótipo do curso aparecem companhias reais. No app de verdade, elas viraram companhias&nbsp;fictícias.</p>
   </section>
 
   <section id="beyond-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="b-t-pt">
     <div class="section-head">
-      <p id="b-t-pt" class="eyebrow">Além do curso · Por minha conta, depois do projeto 9</p>
+      <p id="b-t-pt" class="eyebrow">Além do curso</p>
       <h2>O curso termina no protótipo. Eu quis ver ele&nbsp;funcionando.</h2>
       <p class="body-lg">Usando o Claude como ferramenta, transformei as 7 etapas do Figma em um app de verdade. Criei a marca Nimbo e um design system com texto em contraste AAA, e anotei cada mudança em relação ao Figma com o&nbsp;porquê.</p>
     </div>
-    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/app-1-figma-x-app.webp?v=1" width="2000" height="1729" loading="lazy" alt="Calendário do protótipo no Figma ao lado do calendário do app Nimbo"><figcaption>O calendário: cinza no Figma, preço por cor no&nbsp;app</figcaption></figure>
+    <figure class="nb-fig nb-mid"><img src="../assets/img/nimbo/app-1-figma-x-app.webp?v=2" width="2000" height="1729" loading="lazy" alt="Calendário do protótipo no Figma ao lado do calendário do app Nimbo"><figcaption>O calendário: cinza no Figma, preço por cor no&nbsp;app</figcaption></figure>
     <div class="nb-part">
       <h3 class="steps-title">Destaque: Nimbo Assistant</h3>
-      <p class="body">A ideia de IA do desafio virou real. Três caminhos, para ninguém precisar saber o que perguntar. A IA só fala de voos que existem no app, e se ela falhar, o app continua&nbsp;funcionando.</p>
+      <p class="body">A IA ajuda a pessoa a decidir. Ela sugere destinos para a viagem que a pessoa imagina, acha os melhores dias para o orçamento e compara voos por preço, horário e escalas. Três caminhos, para ninguém precisar saber o que&nbsp;perguntar.</p>
     </div>
     <div class="nb-shots nb-3">
-      <figure><img src="../assets/img/nimbo/app-2-assistente-caminhos.webp?v=1" width="760" height="1226" loading="lazy" alt="Nimbo Assistant com três opções"><figcaption><strong>Três caminhos</strong><span>Me inspire, já sei para onde vou, compare meus&nbsp;voos</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-3-assistente-inspire.webp?v=1" width="760" height="1226" loading="lazy" alt="Assistente sugerindo Palma de Mallorca com roteiro de 3 dias"><figcaption><strong>Me inspire</strong><span>Destinos e um roteiro curto de 3&nbsp;dias</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-4-assistente-comparar.webp?v=1" width="760" height="1226" loading="lazy" alt="Assistente comparando 12 voos"><figcaption><strong>Compare meus voos</strong><span>Mais barato, mais rápido e melhor&nbsp;equilíbrio</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-2-assistente-caminhos.webp?v=2" width="760" height="1226" loading="lazy" alt="Nimbo Assistant com três opções"><figcaption><strong>Três caminhos</strong><span>Me inspire, já sei para onde vou, compare meus&nbsp;voos</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-3-assistente-inspire.webp?v=2" width="760" height="1226" loading="lazy" alt="Assistente sugerindo Palma de Mallorca com roteiro de 3 dias"><figcaption><strong>Me inspire</strong><span>Destinos e um roteiro curto de 3&nbsp;dias</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-4-assistente-comparar.webp?v=2" width="760" height="1226" loading="lazy" alt="Assistente comparando 12 voos"><figcaption><strong>Compare meus voos</strong><span>Mais barato, mais rápido e melhor&nbsp;equilíbrio</span></figcaption></figure>
     </div>
     <div class="nb-part">
       <h3 class="steps-title">No celular</h3>
       <p class="body">A reserva inteira, do jeito que os testes&nbsp;pediram.</p>
     </div>
     <div class="nb-shots nb-4">
-      <figure><img src="../assets/img/nimbo/app-5-celular-tarifa.webp?v=1" width="760" height="1226" loading="lazy" alt="Escolha da tarifa com a bagagem listada"><figcaption><strong>Tarifas</strong><span>O que cada tarifa inclui, logo de&nbsp;cara</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-6-celular-voos.webp?v=1" width="760" height="1226" loading="lazy" alt="Lista de voos de Dublin para Londres"><figcaption><strong>Voos</strong><span>Preços dos dias próximos no&nbsp;topo</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-7-celular-assentos.webp?v=1" width="760" height="1226" loading="lazy" alt="Mapa de assentos com preços"><figcaption><strong>Assentos</strong><span>Preço em cada&nbsp;assento</span></figcaption></figure>
-      <figure><img src="../assets/img/nimbo/app-8-celular-confirmada.webp?v=1" width="760" height="1226" loading="lazy" alt="Tela de reserva confirmada"><figcaption><strong>Confirmada</strong><span>Código, calendário e próximos&nbsp;passos</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-5-celular-tarifa.webp?v=2" width="760" height="1226" loading="lazy" alt="Escolha da tarifa com a bagagem listada"><figcaption><strong>Tarifas</strong><span>O que cada tarifa inclui, logo de&nbsp;cara</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-6-celular-voos.webp?v=2" width="760" height="1226" loading="lazy" alt="Lista de voos de Dublin para Londres"><figcaption><strong>Voos</strong><span>Preços dos dias próximos no&nbsp;topo</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-7-celular-assentos.webp?v=2" width="760" height="1226" loading="lazy" alt="Mapa de assentos com preços"><figcaption><strong>Assentos</strong><span>Preço em cada&nbsp;assento</span></figcaption></figure>
+      <figure><img src="../assets/img/nimbo/app-8-celular-confirmada.webp?v=2" width="760" height="1226" loading="lazy" alt="Tela de reserva confirmada"><figcaption><strong>Confirmada</strong><span>Código, calendário e próximos&nbsp;passos</span></figcaption></figure>
     </div>
     <div class="nb-part">
       <h3 class="steps-title">No computador, o que muda</h3>
       <p class="body">O Figma só tinha celular, então desenhei a tela grande direto no código: filtros sempre à vista, etapas da reserva no menu e o resumo da viagem fixo ao&nbsp;lado.</p>
     </div>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/app-9-celular-x-computador.webp?v=1" width="2000" height="970" loading="lazy" alt="Lista de voos no celular e no computador"><figcaption>A mesma tela no celular e no&nbsp;computador</figcaption></figure>
-    <figure class="nb-fig"><img src="../assets/img/nimbo/app-10-computador-your-trip.webp?v=1" width="2000" height="1302" loading="lazy" alt="Tela de tarifas no computador com o resumo da viagem"><figcaption>Tela de tarifas com o resumo “Your trip” ao&nbsp;lado</figcaption></figure>
+    <figure class="nb-fig"><img src="../assets/img/nimbo/app-9-celular-x-computador.webp?v=2" width="2000" height="970" loading="lazy" alt="Lista de voos no celular e no computador"><figcaption>A mesma tela no celular e no&nbsp;computador</figcaption></figure>
+    <figure class="nb-fig"><img src="../assets/img/nimbo/app-10-computador-your-trip.webp?v=2" width="2000" height="1302" loading="lazy" alt="Tela de tarifas no computador com o resumo da viagem"><figcaption>Tela de tarifas com o resumo “Your trip” ao&nbsp;lado</figcaption></figure>
     <div class="nb-part">
       <h3 class="steps-title">Resultado</h3>
       <p class="body">No ar, aberto para qualquer&nbsp;pessoa.</p>
@@ -318,7 +332,7 @@
       </dl>
     </div>
     <p class="test-note">Acessível: áreas de toque de 44 px, foco visível, funciona pelo&nbsp;teclado.</p>
-    <div class="nb-links"><a class="btn" href="https://monikepereira.github.io/nimbo/" target="_blank" rel="noopener">Abrir o app<span class="ico ico-ext" aria-hidden="true"></span></a><a class="btn btn-ghost" href="https://github.com/Monikepereira/nimbo" target="_blank" rel="noopener">Ver o código<span class="ico ico-ext" aria-hidden="true"></span></a></div>
+    <div class="nb-links"><a class="btn" href="https://monikepereira.github.io/nimbo/" target="_blank" rel="noopener">Abrir o app<span class="ico ico-ext" aria-hidden="true"></span></a></div>
   </section>
 
   <section id="learnings-pt" class="wrap section pt" lang="pt-BR" aria-labelledby="l-t-pt">
@@ -329,7 +343,7 @@
     <div class="nb-learn">
       <div><span class="num">01</span><div><h3>Testar sites reais antes</h3><p class="body">Ver pessoas em sites reais mostrou o que irrita de&nbsp;verdade.</p></div></div>
       <div><span class="num">02</span><div><h3>O protótipo esconde coisas</h3><p class="body">O app real mostrou erros, limites e a tela&nbsp;grande.</p></div></div>
-      <div><span class="num">03</span><div><h3>IA precisa de plano B</h3><p class="body">O app nunca pode parar por causa&nbsp;dela.</p></div></div>
+      <div><span class="num">03</span><div><h3>Testar num app funcionando</h3><p class="body">Um app real permite testar o fluxo inteiro, qualquer tamanho de tela e novos layouts, e mudar em&nbsp;minutos.</p></div></div>
     </div>
   </section>
 

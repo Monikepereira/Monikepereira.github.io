@@ -719,10 +719,12 @@ html:not(.show-all) [data-go-filter="ai"], html:not(.show-all) [data-go-filter="
 
 /* Case do Nimbo (18/12/2026) */
 .nb-links { display: flex; flex-wrap: wrap; gap: 12px; }
-.nb-cover img { width: 100%; height: auto; display: block; border-radius: 16px; }
+.nb-group { display: flex; flex-direction: column; gap: 16px; }
+.nb-under .btn { min-height: 44px; padding: 0 16px; font-size: 15px; }
+.nb-cover img { width: 100%; height: auto; display: block; }
 .nb-notice { font-size: 18px; }
 .nb-fig { margin: 0; display: flex; flex-direction: column; gap: 10px; }
-.nb-fig img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+.nb-fig img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
 .nb-fig figcaption, .nb-shots figcaption span { font-size: 15px; color: var(--muted); text-wrap: pretty; }
 .nb-fig.nb-mid { max-width: 860px; }
 .nb-part { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--line); padding-top: 40px; max-width: 760px; }
@@ -731,7 +733,7 @@ html:not(.show-all) [data-go-filter="ai"], html:not(.show-all) [data-go-filter="
 .nb-shots.nb-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .nb-shots.nb-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .nb-shots figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
-.nb-shots img { width: 100%; height: auto; display: block; border-radius: 12px; }
+.nb-shots img { width: 100%; height: auto; display: block; }
 .nb-shots figcaption { display: flex; flex-direction: column; gap: 4px; }
 .nb-shots strong { font-size: 17px; font-weight: 700; }
 .nb-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -753,7 +755,6 @@ a.next-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(2,
   .nb-shots { gap: 24px 12px; }
   .nb-shots strong { font-size: 16px; }
   .nb-stats { grid-template-columns: 1fr; }
-  .nb-cover img, .nb-fig img { border-radius: 10px; }
   .nb-next-img { min-height: 180px; }
   .nb-part { padding-top: 28px; }
 }
