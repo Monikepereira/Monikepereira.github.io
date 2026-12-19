@@ -714,8 +714,8 @@ a.card:hover .go .ico { transform: translateX(4px); }
 
 /* Site público x link /portfolio (11/12): projetos privados só aparecem com html.show-all */
 html:not(.show-all) .priv,
-html:not(.show-all) [data-filter="ai"], html:not(.show-all) [data-filter="apparel"],
-html:not(.show-all) [data-go-filter="ai"], html:not(.show-all) [data-go-filter="apparel"] { display: none !important; }
+html:not(.show-all) [data-filter="apparel"],
+html:not(.show-all) [data-go-filter="apparel"] { display: none !important; }
 
 /* Case do Nimbo (18/12/2026) */
 .nb-links { display: flex; flex-wrap: wrap; gap: 12px; }
