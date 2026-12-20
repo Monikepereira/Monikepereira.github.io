@@ -758,3 +758,16 @@ a.next-card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(2,
   .nb-next-img { min-height: 180px; }
   .nb-part { padding-top: 28px; }
 }
+
+/* Vídeo de demonstração no case do Our Tree (20/12/2026) */
+.case-demo { display: flex; align-items: center; gap: 64px; border-top: 1px solid var(--line); padding-top: 40px; }
+.demo-text { flex: 1 1 0; display: flex; flex-direction: column; gap: 14px; max-width: 520px; }
+.demo-text h2 { text-wrap: pretty; }
+.demo-text .body { text-wrap: pretty; }
+.demo-note { font-size: 14px; color: var(--muted); }
+.demo-video { margin: 0; flex: 0 0 auto; width: 320px; }
+.demo-video video { display: block; width: 100%; height: auto; aspect-ratio: 786 / 1318; border-radius: 18px; border: 1px solid var(--line-2); background: #F4F1EA; box-shadow: 0 12px 28px rgba(2,80,35,.10); }
+@media (max-width: 760px) {
+  .case-demo { flex-direction: column; align-items: stretch; gap: 24px; padding-top: 8px; border-top: 0; }
+  .demo-video { width: min(300px, 82%); align-self: center; }
+}
